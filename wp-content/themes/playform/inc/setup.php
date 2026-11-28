@@ -618,10 +618,23 @@ function playform_seed_category_texts(): void {
 			wp_update_term( $term->term_id, 'product_cat', [ 'description' => $intro ] );
 		}
 	}
+	// 28. nov. 2026: lange SEO-tekster til alle kategorier i content/category-texts.php (vinder over listen ovenfor).
+	$file = get_template_directory() . '/content/category-texts.php';
+	if ( file_exists( $file ) ) {
+		$texts = array_replace( $texts, (array) require $file );
+	}
 	foreach ( $texts as $slug => $t ) {
 		$term = get_term_by( 'slug', $slug, 'product_cat' );
 		if ( ! $term ) {
 			continue;
+		}
+		// 'refresh' => N: overskriv de gemte tekster én gang.
+		if ( ! empty( $t['refresh'] ) && (int) get_term_meta( $term->term_id, 'pf_text_rev', true ) < (int) $t['refresh'] ) {
+			wp_update_term( $term->term_id, 'product_cat', [ 'description' => '' ] );
+			delete_term_meta( $term->term_id, 'pf_seo_text' );
+			delete_term_meta( $term->term_id, 'pf_faq' );
+			update_term_meta( $term->term_id, 'pf_text_rev', (int) $t['refresh'] );
+			$term = get_term( $term->term_id, 'product_cat' );
 		}
 		if ( ! $term->description && ! empty( $t['intro'] ) ) {
 			wp_update_term( $term->term_id, 'product_cat', [ 'description' => $t['intro'] ] );
