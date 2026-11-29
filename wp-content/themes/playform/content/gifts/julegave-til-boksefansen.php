@@ -30,5 +30,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt, og sidste bestillingsdato før jul står på butikkens egen side. Tunge varer som sandsække kan have længere leveringstid, så bestil i god tid.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Det varierer fra butik til butik. Mange giver forlænget bytteret omkring jul, men vilkårene står hos den enkelte butik. Gem ordrebekræftelsen, så størrelsen kan byttes, hvis handskerne ikke passer.' ],
 	],
-	'related'     => [ 'julegave-til-ham', 'julegaver-til-den-sportsglade', 'julegave-under-200-kr' ],
+	'related'     => [ 'julegave-til-ham', 'julegaveideer', 'julegave-under-200-kr' ],
 ];

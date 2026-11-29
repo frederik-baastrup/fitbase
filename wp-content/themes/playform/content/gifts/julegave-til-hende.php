@@ -30,5 +30,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt, og sidste bestillingsdato før jul står på butikkens egen side. Bestil i god tid, især hvis gaven er stor.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Det varierer fra butik til butik. Mange giver forlænget bytteret omkring jul, men vilkårene står hos den enkelte butik. Gem ordrebekræftelsen, og bed om en byttebon, så hun kan bytte, hvis noget ikke passer.' ],
 	],
-	'related'     => [ 'julegaver-til-den-sportsglade', 'julegave-til-yogaelskeren', 'julegave-under-200-kr', 'stor-julegave-hjemmetraening' ],
+	'related'     => [ 'julegaveideer', 'julegave-til-yogaelskeren', 'julegave-under-200-kr', 'stor-julegave-hjemmetraening' ],
 ];

@@ -6,6 +6,7 @@ return [
 	'seo_title'   => 'Julegaver til den sportsglade {year} → {n} idéer til hjemmetræning',
 	'description' => 'Julegaver til den, der elsker at træne: kettlebells, yogamåtter, massagepistoler, boksehandsker og store maskiner til stuen. Dagens priser fra butikkerne.',
 	'occasion'    => 'jul',
+	'aliases'     => [ 'julegaver-til-den-sportsglade' ],
 	'hub'         => true,
 	'order'       => 0,
 	'intro'       => '<p>Skal der ligge noget til den sportsglade under træet? Her er gaver, der bliver brugt allerede i januar: lodder til stuegulvet, yogamåtter, redskaber til efter træningen, boksehandsker og større maskiner til dem, der gerne vil træne derhjemme.</p><p>Alt står med dagens pris hos de butikker, vi samarbejder med, og kun varer på lager med billede kommer med. Vælg efter modtager og budget, eller gå videre til en af de mere specifikke gavesider længere nede.</p>',
