@@ -55,19 +55,18 @@ HTML,
 			'less'    => [ 'Dig, der kun leder efter den billigste løsning' ],
 		],
 		[
-			'ean'     => '7051944186704',
-			'price'   => 2800,
-			'name'    => 'Jumpmaster Premium Inground 3,65 m',
+			'ean'     => '7051944186735',
+			'price'   => 4000,
+			'name'    => 'Jumpmaster Premium Inground 4,3 m',
 			'role'    => 'Bedst nedgravet',
 			'reviews' => [],
-			'verdict' => 'Nedgravet trampolin på 3,65 m med Premium hoppedug, 72 fjedre, sikkerhedsnet og livstidsgaranti på rammen.',
+			'verdict' => 'Stor nedgravet trampolin på 4,3 m med Premium hoppedug og 96 fjedre.',
 			'why'     => <<<'HTML'
 <p>Jumpmaster Premium Inground er til familien, der vil have trampolinen til at gå i ét med græsplænen. Den graves ned, så hoppefladen ligger lavt. Børnene kan gå direkte på uden stige, faldhøjden bliver mindre, og haven ser mere ryddelig ud.</p>
-<p>Hoppedugen lukker mere luft igennem end en almindelig dug, og sammen med 72 bløde, galvaniserede fjedre giver det et højt og jævnt hop – også for de mindste. Diameteren på 3,65 m giver god plads til leg og passer i de fleste haver.</p>
-<p>Sikkerhedsnettet er finmasket, UV- og rivebestandigt og holdes stramt af en stålring i toppen. Kantpolstringen er 36 cm bred, rammen er i galvaniseret stål, og maks. brugervægt er 130 kg. Hullet skal være 325 cm i diameter og 70 cm dybt på midten.</p>
+<p>Med 4,3 m i diameter, 96 fjedre og Premium hoppedug er den lavet til et højt hop og en stabil konstruktion, som hele familien kan bruge. Den store flade kræver til gengæld et stort hul, så mål haven op, og find producentens mål for hullet, før du bestiller.</p>
 HTML,
-			'good'    => [ 'Familier med små børn', 'Dig, der vil have en diskret trampolin i haven' ],
-			'less'    => [ 'Dig, der ikke vil grave et hul i haven' ],
+			'good'    => [ 'Familier med flere børn', 'Dig, der vil have en diskret trampolin i haven' ],
+			'less'    => [ 'Dig, der ikke vil grave et hul i haven', 'Små haver' ],
 		],
 	],
 	'guide'    => <<<'HTML'

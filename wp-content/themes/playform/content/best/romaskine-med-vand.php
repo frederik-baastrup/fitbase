@@ -44,18 +44,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange træningsprogrammer og data', 'Dig, der vil have alle specifikationer på plads på forhånd – beskrivelsen er sparsom' ],
 		],
 		[
-			'ean'     => '4044163022659',
-			'slug'    => 'top-sport-wp5000-foldbar-vandromaskine',
-			'name'    => 'Top Sport WP5000',
+			'ean'     => '4044163025629',
+			'price'   => 4999,
+			'name'    => 'Top Sport Colorado',
 			'role'    => 'Bedst til lille plads',
 			'reviews' => [],
-			'verdict' => 'Foldbar vandromaskine i bøgetræ med både vand- og magnetmodstand – til dig, der skal kunne rydde gulvet efter træning.',
+			'verdict' => 'Foldbar romaskine med både vand- og magnetmodstand og Kinomap – til dig, der skal kunne rydde gulvet efter træning.',
 			'why'     => <<<'HTML'
-<p>En romaskine fylder typisk omkring to meter i længden, og det er ofte dét, der får folk til at tøve. Top Sport WP5000 er bygget til at kunne foldes og gemmes væk med et pladsbesparende design og nem opbevaring.</p>
-<p>Den kombinerer vandmodstand med magnetmodstand (hybrid), så du både får lyden og fornemmelsen af vand og mulighed for at justere modstanden mere præcist. Rammen er i bøgetræ, så den ser stadig pæn ud, når den står fremme.</p>
+<p>En romaskine fylder typisk omkring to meter i længden, og det er ofte dét, der får folk til at tøve. Top Sport Colorado kan foldes sammen, så den kan stilles til side, når du er færdig med at ro.</p>
+<p>Modstanden er hybrid: vand og magnet arbejder sammen, så du får lyden og fornemmelsen af vand og samtidig flere muligheder for at styre, hvor tungt det skal være. Computeren hedder Smart Control, og maskinen kan bruges med Kinomap, hvis du vil ro virtuelle ruter.</p>
 HTML,
 			'good'    => [ 'Dig, der bor småt og skal kunne gemme romaskinen væk', 'Dig, der vil have både vandfølelse og justerbar modstand' ],
-			'less'    => [ 'Dig, der vil have en ren vandromaskine uden magnet' ],
+			'less'    => [ 'Dig, der vil have en ren vandromaskine uden magnet', 'Dig, der vil have alle mål og specifikationer på plads – tjek produktsiden' ],
 		],
 		[
 			'ean'     => '4044163024615',
