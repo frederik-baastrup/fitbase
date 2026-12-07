@@ -30,18 +30,18 @@ HTML,
 			'less'    => [ 'Dig, der skal bruge meget kraftig modstand' ],
 		],
 		[
-			'ean'     => '5714237003288',
-			'price'   => 178,
-			'name'    => 'Odin Crossfit PowerBand, Niveau 5, 4,5 cm Hard',
+			'ean'     => '5714237003295',
+			'price'   => 228,
+			'name'    => 'Odin Crossfit PowerBand, Niveau 6, 6,4 cm X-Hard',
 			'role'    => 'Bedst til tung træning',
 			'reviews' => [],
-			'verdict' => 'Kraftigt powerband i bredden 4,5 cm og styrken Hard fra Odin.',
+			'verdict' => 'Bredt og kraftigt powerband på 6,4 cm i styrken X-Hard fra samme serie som vores førstevalg.',
 			'why'     => <<<'HTML'
-<p>Hvis Medium føles for let, er Odin Crossfit PowerBand i Niveau 5 næste skridt. Båndet er 4,5 cm bredt og har styrken Hard, så det passer til dig, der er stærk nok til, at et lettere bånd ikke giver nok udfordring.</p>
-<p>Det er et godt valg til tunge øvelser og til dig, der gerne vil have en kraftig modstand i en bænkpres- eller squatrutine. Skal du bruge båndet som hjælp til pull-ups, kræver Hard, at du allerede er ret stærk, eller at du er tung.</p>
+<p>Odin Crossfit PowerBand i Niveau 6 er 6,4 cm bredt og har styrken X-Hard. Det er et stort hop op fra Medium og er tænkt til dig, der har brug for meget modstand – fx når båndet skal spændes om stangen til squat og bænkpres, eller når du vil have kraftig hjælp i de første pull-ups som tung løfter.</p>
+<p>Da båndet hører til samme serie som Niveau 4, kan de to bruges sammen: det smalle til lettere øvelser og stræk, det brede til de tunge sæt. Er du ny med powerbands, er det klogt at starte med et lettere niveau og arbejde dig op.</p>
 HTML,
-			'good'    => [ 'Dig, der er stærk', 'Tunge løft med modstand', 'Dig, der er trænet i forvejen' ],
-			'less'    => [ 'Begyndere, der skal bruge hjælp til pull-ups' ],
+			'good'    => [ 'Stærke løftere, der vil have meget modstand', 'Squat og bænkpres med bånd', 'Tunge personer, der skal have hjælp til pull-ups' ],
+			'less'    => [ 'Begyndere og lette mobilitetsøvelser' ],
 		],
 		[
 			'ean'     => '5704796046482',

@@ -1,7 +1,7 @@
 <?php
 /**
  * Overført fra det gamle fitbase.dk (/spinningcykel-med-computer/) og omskrevet.
- * Fakta om produkterne kommer kun fra butikkernes produktdata. Anmeldelser er af samme model (Keiser M3i).
+ * Fakta om produkterne kommer kun fra butikkernes produktdata. Ingen påstand om egen afprøvning.
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -12,23 +12,21 @@ return [
 	'more_cat' => 'spinningcykel',
 	'intro'    => <<<'HTML'
 <p>En spinningcykel er bygget til hård træning: et tungt svinghjul, en sportslig siddestilling og modstand, der kan skrues helt op. Med en computer på styret får du data at træne efter – tid, distance, puls, kadence og på de bedste modeller watt – og ofte mulighed for at koble cyklen til apps som Zwift eller Kinomap.</p>
-<p>Herunder er vores bud på de 5 bedste spinningcykler med computer hos de butikker, vi samarbejder med, lige nu. Den ene er grundigt anmeldt af uafhængige medier – links står ved produktet. Nederst finder du en købsguide.</p>
+<p>Herunder er vores bud på de 5 bedste spinningcykler med computer hos de butikker, vi samarbejder med, lige nu. Nederst finder du en købsguide.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '7051944081085',
-			'slug'    => 'm3i-ftms-display-spinningcykel',
-			'name'    => 'Keiser M3i',
+			'ean'     => '7051943748668',
+			'price'   => 29995,
+			'name'    => 'Keiser M3i Studio Plus',
 			'role'    => 'Bedst samlet',
-			'reviews' => [
-				[ 'Treadmill Review Guru', 'https://www.treadmillreviewguru.com/keiser-m3i-indoor-bike-review' ],
-			],
-			'verdict' => 'Professionel spinningcykel med wattmåling, 24 modstandsniveauer og Bluetooth – kendt fra træningscentre.',
+			'reviews' => [],
+			'verdict' => 'Professionel spinningcykel med Studio Display, Coach by Color, 72 modstandsniveauer og forbindelse via Bluetooth og ANT+.',
 			'why'     => <<<'HTML'
-<p>Keiser M3i er en af de mest kendte spinningcykler i træningscentre og er anmeldt grundigt af blandt andre Garage Gym Reviews. Den er en spinningcykel til virksomhed og træningscenter med wattmåling, 24 modstandsniveauer, Bluetooth og understøttelse af træningsapps.</p>
-<p>Wattmåling er det bedste mål for, hvor hårdt du arbejder, og det gør det muligt at træne præcist efter programmer. Prisen er høj, men den er bygget til mange års hård brug.</p>
+<p>Keiser M3i er en spinningcykel, mange kender fra træningscentre, og Studio Plus er udgaven med Keisers Studio Display og Coach by Color. Modstanden kan stilles i hele 72 niveauer, så du kan finjustere belastningen i små trin – også til intervaller, hvor forskellen mellem to niveauer skal kunne mærkes uden at være et spring.</p>
+<p>Computeren taler med populære træningsapps via både Bluetooth og ANT+, så du kan følge træningen i den app, du foretrækker. Prisen ligger i den professionelle klasse, men det er en pro-cykel til hård og hyppig brug, og den kan sagtens deles af flere i husstanden.</p>
 HTML,
-			'good'    => [ 'Dig, der træner hårdt og ofte', 'Dig, der vil træne efter watt', 'Familier, hvor flere skal bruge cyklen' ],
+			'good'    => [ 'Dig, der træner hårdt og ofte', 'Træning med apps via Bluetooth eller ANT+', 'Familier, hvor flere skal bruge cyklen' ],
 			'less'    => [ 'Dig med et begrænset budget' ],
 		],
 		[

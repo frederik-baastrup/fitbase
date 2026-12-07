@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'trampoliner',
 	'intro'    => <<<'HTML'
 <p>En trampolin til nedgravning – også kaldet inground-trampolin – står i niveau med græsplænen. Den er nemmere at komme op på for små børn, ser pænere ud i haven og tager mindre af udsigten. Til gengæld kræver den et hul og lidt planlægning.</p>
-<p>Herunder er vores bud på de 2 bedste nedgravede trampoliner hos de butikker, vi samarbejder med, lige nu. Nederst får du det, du skal vide om at vælge og grave en trampolin ned.</p>
+<p>Herunder er vores bud på den bedste nedgravede trampolin hos de butikker, vi samarbejder med, lige nu. Nederst får du det, du skal vide om at vælge og grave en trampolin ned.</p>
 HTML,
 	'picks'    => [
 		[
@@ -27,19 +27,6 @@ HTML,
 HTML,
 			'good'    => [ 'Familier med flere børn', 'Dig, der vil have god plads og en stabil konstruktion' ],
 			'less'    => [ 'Små haver eller dig, der vil undgå et stort hul' ],
-		],
-		[
-			'ean'     => '7051944186704',
-			'name'    => 'Jumpmaster Premium Inground 3,65 m',
-			'role'    => 'Bedst til prisen',
-			'reviews' => [],
-			'verdict' => 'Nedgravet trampolin på 3,65 m med 72 fjedre og Premium hoppedug.',
-			'why'     => <<<'HTML'
-<p>Jumpmaster Premium Inground 3,65 m er en nedgravet trampolin med Premium hoppedug og 72 fjedre, beskrevet som stabil og med et diskret design til haven. Den er den billigste af vores nedgravede valg.</p>
-<p>Den mindre størrelse kræver et mindre hul og passer til haver med begrænset plads.</p>
-HTML,
-			'good'    => [ 'Mindre haver', 'Dig, der vil have en nedgravet trampolin til en lavere pris' ],
-			'less'    => [ 'Dig, der vil have den størst mulige hoppeflade' ],
 		],
 	],
 	'guide'    => <<<'HTML'

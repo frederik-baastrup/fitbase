@@ -16,17 +16,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8717842033852',
-			'slug'    => 'tunturi-signature-e60-r-siddecykel',
-			'name'    => 'Tunturi Signature E60-R',
+			'ean'     => '4044163025292',
+			'price'   => 4499,
+			'name'    => 'Top Sport Ergometer RS4000',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Lav, bred indstigning, justerbar rygstøtte og 48 modstandsniveauer – komfortabel og nem at komme op på.',
+			'verdict' => 'Siddecykel med åndbart mesh-ryglæn, 32 motorstyrede modstandsniveauer, watt-visning og plads til brugere op til 150 kg.',
 			'why'     => <<<'HTML'
-<p>Tunturi Signature E60-R er en siddecykel, hvor du sidder tilbagelænet med støtte i ryggen. Har den lav, bred indstigning og justerbar rygstøtte, 48 modstandsniveauer og 26 programmer til varieret og skånsom træning, og en Bluetooth-monitor, der kan bruges med Tunturi Routes og Zwift.</p>
-<p>Den lave indstigning er den vigtigste egenskab for mange ældre: du skal ikke svinge benet over en stang. De mange modstandsniveauer betyder, at du kan starte meget let og skrue op over tid.</p>
+<p>Top Sport Ergometer RS4000 er en siddecykel, hvor du sidder tilbagelænet med ryggen støttet af et ryglæn i åndbart mesh. Det er en rolig og tryg måde at træne på, fordi du sidder lavt og ikke skal holde balancen som på en almindelig motionscykel.</p>
+<p>Modstanden styres af en motor i 32 niveauer, så du kan begynde helt let og gå op i små skridt, efterhånden som kræfterne kommer. Skærmen viser watt, hvilket gør det nemt at se, om du træner lige så hårdt som sidst. Konstruktionen er stabil og tager brugere op til 150 kg, og cyklen er nem at flytte, hvis den skal stå et andet sted, når den ikke bruges.</p>
 HTML,
-			'good'    => [ 'Dig, der har svært ved at komme op på en almindelig cykel', 'Dig, der vil have støtte i ryggen', 'Daglig, skånsom træning' ],
+			'good'    => [ 'Dig, der vil sidde trygt med støtte i ryggen', 'Små og jævne skridt op i modstand', 'Daglig, skånsom træning' ],
 			'less'    => [ 'Meget små rum – en siddecykel fylder mere i længden' ],
 		],
 		[

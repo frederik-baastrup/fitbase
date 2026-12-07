@@ -30,15 +30,15 @@ HTML,
 			'less'    => [ 'Dig, der vil kaste bolden mod en væg og have den tilbage' ],
 		],
 		[
-			'ean'     => '5714241006978',
-			'price'   => 139,
-			'name'    => 'Nordic Strength Slam Ball 5 kg',
+			'ean'     => '5714241005117',
+			'price'   => 149,
+			'name'    => 'Nordic Strength Slam Ball 6 kg',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Slam ball på 5 kg i Black Series, som fås i flere vægte.',
+			'verdict' => 'Slam ball på 6 kg i Black Series, som fås i flere vægte.',
 			'why'     => <<<'HTML'
-<p>Nordic Strengths slam ball er en del af Black Series og fås i mange vægte, så du kan vælge præcis den, der passer til dig. 5 kg-udgaven er billig i forhold til sin vægt og er til funktionel træning, hvor du slammer bolden i gulvet.</p>
-<p>Vægten står på selve bolden, men billedet i butikken viser en generisk slam ball, så farven kan afvige. Passer 5 kg ikke, kan du se efter de andre vægte i serien.</p>
+<p>Nordic Strengths slam ball er en del af Black Series og fås i mange vægte, så du kan vælge præcis den, der passer til dig. 6 kg-udgaven er billig i forhold til sin vægt og giver lidt mere modstand end en 5 kg-bold, når du slammer den i gulvet til funktionel træning.</p>
+<p>Vægten står på selve bolden, men billedet i butikken viser en generisk slam ball, så farven kan afvige. Er 6 kg for tungt til at starte med, kan du se efter de lettere vægte i serien.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have mest bold for pengene', 'Dig, der vil vælge mellem mange vægte' ],
 			'less'    => [ 'Dig, der vil have en bold med bestemt farve eller design' ],

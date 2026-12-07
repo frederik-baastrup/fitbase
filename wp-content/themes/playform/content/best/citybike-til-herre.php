@@ -16,8 +16,10 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5712701017755',
+			'ean'     => '5712701017779',
+			'eans'    => [ '5712701017779', '5712701017762', '5712701017755' ],
 			'slug'    => 'centurion-le-mans-herre-7g-sort',
+			'price'   => 4999,
 			'name'    => 'Centurion Le Mans Herre 7g',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -61,19 +63,20 @@ HTML,
 			'less'    => [ 'Dig, der vil have en fuldt udstyret, vedligeholdelsesfri citybike' ],
 		],
 		[
-			'ean'     => '5712701007640',
-			'price'   => 4860,
-			'name'    => 'Winther Black Winther 5 Herre 7g',
-			'role'    => 'Klassisk fuldt udstyret',
+			'ean'     => '4054571541482',
+			'eans'    => [ '4054571541482', '4054571541499', '4054571541505' ],
+			'price'   => 5499,
+			'name'    => 'Cube Nature ONE FE Herre',
+			'role'    => 'Fuldt udstyret til by og grus',
 			'reviews' => [],
-			'verdict' => 'Helsort, klassisk herrecykel med aluminiumsstel, 7 indvendige gear, gelsadel og masser af udstyr.',
+			'verdict' => 'Trekkingcykel med affjedret forgaffel, brede Schwalbe-dæk, Shimano Essa 1x8 og alt udstyret monteret.',
 			'why'     => <<<'HTML'
-<p>Black Winther 5 er til dig, der vil have en komplet hverdagscykel i et tidløst look. Den er helsort fra stel til detaljer og kommer med masser af udstyr, så den er klar til arbejdsturen, indkøbene og byen.</p>
-<p>Komforten er i fokus: gelsadlen er blød at sidde på, håndtagene er ergonomisk formede, og frempinden kan justeres, så du kan indstille styret til en afslappet siddestilling. Det er rart, når cyklen bruges hver dag.</p>
-<p>Stellet er i aluminium, og de 7 indvendige gear sidder beskyttet i navet, hvor regn og snavs ikke slider på dem. Du bremser med fodbremse og fælgbremse – enkelt og nemt at vedligeholde.</p>
+<p>Cube Nature ONE FE er en klassisk trekkingcykel, og FE står for Fully Equipped: udstyret er monteret fra start, så den kan bruges til arbejde og indkøb lige fra første tur. Den er et godt bud til dig, der kører en del på brosten, grusstier eller dårlige cykelstier.</p>
+<p>Forgaflen fra SR Suntour har 63 mm vandring og tager toppen af ujævnhederne, og de 45 mm brede Schwalbe Land Cruiser-dæk giver en stabil kørsel. Gearingen er Shimano Essa 1x8 – én klinge foran og otte gear bagpå, som er enkelt at betjene.</p>
+<p>Udvendige gear kræver lidt mere pleje end navgear, så sørg for at holde kæden ren og smurt, hvis cyklen står ude.</p>
 HTML,
-			'good'    => [ 'Daglig pendling', 'Dig, der vil sidde komfortabelt', 'Dig, der kan lide et helsort look' ],
-			'less'    => [ 'Dig, der vil have skivebremser' ],
+			'good'    => [ 'Pendling på brosten og grusveje', 'Dig, der vil have en fuldt udstyret cykel med affjedring' ],
+			'less'    => [ 'Dig, der vil have navgear og et minimum af vedligeholdelse' ],
 		],
 		[
 			'ean'     => '5711278051001',

@@ -16,8 +16,10 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5712701017816',
+			'ean'     => '5712701017830',
+			'eans'    => [ '5712701017830', '5712701017823', '5712701017816' ],
 			'slug'    => 'centurion-le-mans-dame-7g-sort',
+			'price'   => 4999,
 			'name'    => 'Centurion Le Mans Dame 7g',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

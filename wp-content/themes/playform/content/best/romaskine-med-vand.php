@@ -44,18 +44,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange træningsprogrammer og data', 'Dig, der vil have alle specifikationer på plads på forhånd – beskrivelsen er sparsom' ],
 		],
 		[
-			'ean'     => '4044163025629',
-			'price'   => 4999,
-			'name'    => 'Top Sport Colorado',
+			'ean'     => '5704796045461',
+			'price'   => 2499,
+			'name'    => 'ASG Pace',
 			'role'    => 'Bedst til lille plads',
 			'reviews' => [],
-			'verdict' => 'Foldbar romaskine med både vand- og magnetmodstand og Kinomap – til dig, der skal kunne rydde gulvet efter træning.',
+			'verdict' => 'Foldbar vandromaskine med transporthjul, tank til op til 14 liter vand, Bluetooth og Kinomap.',
 			'why'     => <<<'HTML'
-<p>En romaskine fylder typisk omkring to meter i længden, og det er ofte dét, der får folk til at tøve. Top Sport Colorado kan foldes sammen, så den kan stilles til side, når du er færdig med at ro.</p>
-<p>Modstanden er hybrid: vand og magnet arbejder sammen, så du får lyden og fornemmelsen af vand og samtidig flere muligheder for at styre, hvor tungt det skal være. Computeren hedder Smart Control, og maskinen kan bruges med Kinomap, hvis du vil ro virtuelle ruter.</p>
+<p>En romaskine fylder typisk omkring to meter i længden, og det er ofte dét, der får folk til at tøve. ASG Pace kan foldes og har transporthjul, så du kan køre den ind til væggen eller i et hjørne, når du er færdig med at ro.</p>
+<p>Vandtanken tager op til 14 liter, og som på andre vandromaskiner bliver taget tungere, jo hårdere du trækker. Maskinen har Bluetooth og kan bruges med Kinomap, så du kan ro virtuelle ruter, hvis du vil have mere at se på end stuevæggen.</p>
 HTML,
-			'good'    => [ 'Dig, der bor småt og skal kunne gemme romaskinen væk', 'Dig, der vil have både vandfølelse og justerbar modstand' ],
-			'less'    => [ 'Dig, der vil have en ren vandromaskine uden magnet', 'Dig, der vil have alle mål og specifikationer på plads – tjek produktsiden' ],
+			'good'    => [ 'Dig, der bor småt og skal kunne gemme romaskinen væk', 'Dig, der vil have vandmodstand til en lav pris' ],
+			'less'    => [ 'Dig, der vil kunne justere modstanden i faste trin', 'Dig, der vil have alle mål og specifikationer på plads – tjek produktsiden' ],
 		],
 		[
 			'ean'     => '4044163024615',

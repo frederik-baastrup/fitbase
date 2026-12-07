@@ -7,12 +7,12 @@ defined( 'ABSPATH' ) || exit;
 return [
 	'slug'     => 'bedste-isbad',
 	'keyword'  => 'isbad',
-	'title'    => 'Bedste isbad: Vores bud på de 5 bedste',
-	'excerpt'  => 'Isbad til haven eller terrassen: Her er vores bud på de 5 bedste, fra det oppustelige og foldbare til isbad med vandkøler – og en guide til størrelse, isolering og vandpleje.',
+	'title'    => 'Bedste isbad: Vores bud på de 4 bedste',
+	'excerpt'  => 'Isbad til haven eller terrassen: Her er vores bud på de 4 bedste, fra det oppustelige og foldbare til isbad med vandkøler – og en guide til størrelse, isolering og vandpleje.',
 	'more_cat' => 'restitution',
 	'intro'    => <<<'HTML'
 <p>Isbad er gået fra nicheinteresse til noget, mange har stående på terrassen eller i garagen. Du fylder et kar med koldt vand, stiger i, og efter et par minutter er du ude igen. For nogle er det en fast del af ugen efter træning, for andre en daglig vane i haven.</p>
-<p>Det store spørgsmål er, hvilken type isbad du skal vælge. De enkle oppustelige og foldbare modeller er billige og nemme at stille væk, mens modeller med vandkøler holder temperaturen nede, uden at du skal fylde is på hver gang. Her er vores bud på de 5 bedste isbade hos de butikker, vi samarbejder med lige nu – fra den prisvenlige tønde til løsningen med køler. Nederst i guiden gennemgår vi størrelse, isolering og vandpleje, så du ved, hvad du skal kigge efter.</p>
+<p>Det store spørgsmål er, hvilken type isbad du skal vælge. De enkle oppustelige og foldbare modeller er billige og nemme at stille væk, mens modeller med vandkøler holder temperaturen nede, uden at du skal fylde is på hver gang. Her er vores bud på de 4 bedste isbade hos de butikker, vi samarbejder med lige nu – fra det enkle, foldbare kar til løsningen med køler. Nederst i guiden gennemgår vi størrelse, isolering og vandpleje, så du ved, hvad du skal kigge efter.</p>
 HTML,
 	'picks'    => [
 		[
@@ -28,20 +28,6 @@ HTML,
 HTML,
 			'good'    => [ 'Dig, der vil i gang med isbad uden stor investering', 'Opbevaring, hvor karret skal kunne foldes væk' ],
 			'less'    => [ 'Dig, der vil have vandet automatisk kølet' ],
-		],
-		[
-			'ean'     => '5704796039446',
-			'price'   => 499,
-			'name'    => 'Active Sports Gear Isbad 250–260 Liter',
-			'role'    => 'Mest for pengene',
-			'reviews' => [],
-			'verdict' => 'Isbad på 250–260 liter med tre isolerende lag og termolåg – pumpe, reparationskit og taske følger med.',
-			'why'     => <<<'HTML'
-<p>Active Sports Gear Isbad har en kapacitet på 250–260 liter og en isolerende trelagskonstruktion, som er med til at holde temperaturen i vandet. Termolåget hjælper også, når karret står udendørs mellem dyppene.</p>
-<p>Det, der gør det til et godt køb, er pakken: Pumpe, reparationskit og taske følger med, så du kan gå i gang med det samme og stadig have noget at tage fat i, hvis der skulle opstå et lille hul. Prisen er blandt de laveste i guiden.</p>
-HTML,
-			'good'    => [ 'Dig, der vil have det hele i én pakke', 'Begyndere med et lille budget' ],
-			'less'    => [ 'Høje personer, der vil have mere plads' ],
 		],
 		[
 			'ean'     => '8717842036877',
@@ -107,7 +93,7 @@ HTML,
 HTML,
 	'faq'      => [
 		[ 'Hvad er det bedste isbad til hjemmet?', 'Det bedste isbad til hjemmet er et, der er godt isoleret og passer til din højde. Et oppusteligt og foldbart kar er nemmest at komme i gang med, mens en model med køler er bedst til daglig brug.' ],
-		[ 'Hvor stort skal et isbad være?', 'Et isbad på 250–330 liter er rummeligt nok til de fleste. Er du høj, skal du vælge et større kar, så du kan sidde behageligt.' ],
+		[ 'Hvor stort skal et isbad være?', 'Et isbad på omkring 300 liter er rummeligt nok til de fleste. Er du høj, skal du vælge et større kar, så du kan sidde behageligt.' ],
 		[ 'Kan et oppusteligt isbad holde vandet koldt?', 'Ja, hvis det er godt isoleret og har et låg, holder det temperaturen i en rum tid. Flere isolerende lag giver bedre resultat.' ],
 		[ 'Skal et isbad have vandkøler?', 'Nej, men en vandkøler gør det nemmere at holde en konstant lav temperatur. Uden køler kan du bruge is til at holde vandet koldt.' ],
 		[ 'Hvor meget is skal jeg bruge i et isbad?', 'Det afhænger af vandtemperaturen og karrets størrelse. Brug et termometer, og tilsæt is, til du når den temperatur, du ønsker.' ],

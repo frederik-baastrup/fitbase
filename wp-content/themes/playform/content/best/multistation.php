@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'multigym',
 	'intro'    => <<<'HTML'
 <p>Én maskine, mange øvelser. Det er løftet fra en multistation: bryst, ryg, skuldre, arme og ofte også ben trænes på samme stativ, med vægtstak i stedet for løse skiver. Du skal ikke bygge vægte op og tage dem af, og du behøver ikke en træningsmakker til at spotte – du skifter bare pin og træner.</p>
-<p>Derfor er multistationen et oplagt valg til dig, der vil have et komplet hjemmegym uden at skulle sætte dig ind i frie vægte. Her er vores bud på de 5 bedste multistationer hos de butikker, vi samarbejder med lige nu: fra den prisvenlige og kompakte model til en kraftig maskine med pec-dec og høj belastning. Nederst finder du en købsguide til vægtstak, øvelser og plads.</p>
+<p>Derfor er multistationen et oplagt valg til dig, der vil have et komplet hjemmegym uden at skulle sætte dig ind i frie vægte. Her er vores bud på de 5 bedste multistationer hos de butikker, vi samarbejder med lige nu: fra den prisvenlige og kompakte model til en kraftig maskine med indbygget smith rack. Nederst finder du en købsguide til vægtstak, øvelser og plads.</p>
 HTML,
 	'picks'    => [
 		[
@@ -72,17 +72,17 @@ HTML,
 			'less'    => [ 'Dig, der leder efter en maskine til tunge løft' ],
 		],
 		[
-			'ean'     => '7051941311208',
-			'price'   => 11999,
-			'name'    => 'Abilica MultiPower',
+			'ean'     => '5714237012440',
+			'price'   => 9999,
+			'name'    => 'Odin Ragnarok Smith Rack Multistation 144 kg',
 			'role'    => 'Mest kraftfulde',
 			'reviews' => [],
-			'verdict' => 'Kraftigt multigym fra BodyCraft med 90 kg vægtmagasin, patenteret pec-dec-system og op til 180 kg belastning.',
+			'verdict' => 'Multistation og smith rack i ét – til dig, der vil kunne løfte med stang og samtidig have multistationens øvelser.',
 			'why'     => <<<'HTML'
-<p>Abilica MultiPower er multigym fra BodyCraft og den mest kraftfulde maskine i udvalget. Vægtmagasinet er på 90 kg, belastningen kan nå op på 180 kg, og et patenteret pec-dec-system giver mulighed for at træne bryst og skuldre isoleret.</p>
-<p>Maskinen er egnet både til hjemmet og til virksomheder, og den er et godt valg til dig, der vil have en mere seriøs multistation, der kan følge med, når du bliver stærkere. Den kræver plads og et større budget, men giver til gengæld mange muligheder.</p>
+<p>Odin Ragnarok Smith Rack Multistation i 144 kg-udgaven er den mest omfattende maskine i udvalget. Ud over multistationens øvelser får du et smith rack: en vægtstang, der kører på skinner, så du kan lave squat, bænkpres og skulderpres med stang uden en makker til at tage vægten.</p>
+<p>Maskinen er lavet til både begyndere og erfarne, og kombinationen gør den til et helt hjemmegym, hvor du kan vokse fra de første øvelser til tungere løft. Den kræver til gengæld plads og et større budget end de øvrige multistationer her.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en robust maskine i mange år', 'Hjemmet og små virksomheder', 'Dig, der vil have pec-dec og tungere belastning' ],
+			'good'    => [ 'Dig, der vil have stangøvelser og multistation i samme maskine', 'Squat og bænkpres uden spotter', 'Dig, der vil have et hjemmegym at vokse ind i' ],
 			'less'    => [ 'Dig med et mindre budget eller lidt plads' ],
 		],
 	],

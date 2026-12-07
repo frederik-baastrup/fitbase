@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'tilbehor',
 	'intro'    => <<<'HTML'
 <p>Et mavehjul er et af de mindste og billigste redskaber, du kan købe til hjemmetræning, og alligevel er det blandt dem, der giver mest at mærke. Når du ruller fremad og trækker dig tilbage igen, skal hele midtersektionen arbejde for at holde kroppen stabil. Mave, skuldre, ryg og arme er alle i gang på én gang.</p>
-<p>Udvalget er stort, og forskellene ligger i detaljerne: Er der ét hjul eller to? Er håndtagene bløde? Følger der en knæmåtte med? Hvor meget kan hjulet holde til? Her har vi samlet vores bud på de 5 bedste mavehjul hos de butikker, vi samarbejder med: en komplet model med knæmåtte, et justerbart hjul, et rigtigt begynderhjul, det billigste enkeltvalg og et let dobbelthjul. Nederst finder du en købsguide, der hjælper dig med at vælge og komme godt i gang.</p>
+<p>Udvalget er stort, og forskellene ligger i detaljerne: Er der ét hjul eller to? Er håndtagene bløde? Følger der en knæmåtte med? Hvor meget kan hjulet holde til? Her har vi samlet vores bud på de 5 bedste mavehjul hos de butikker, vi samarbejder med: en komplet model med knæmåtte, et justerbart hjul, et rigtigt begynderhjul, det billigste valg og et let dobbelthjul. Nederst finder du en købsguide, der hjælper dig med at vælge og komme godt i gang.</p>
 HTML,
 	'picks'    => [
 		[
@@ -58,18 +58,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have en medfølgende knæmåtte' ],
 		],
 		[
-			'ean'     => '5704796035837',
-			'price'   => 49,
-			'name'    => 'Active Sports Gear Ab Wheel',
+			'ean'     => '5714237007033',
+			'price'   => 58,
+			'name'    => 'Odin Ab Wheel Mavehjul',
 			'role'    => 'Billigste valg',
 			'reviews' => [],
-			'verdict' => 'Enkelt mavehjul med ergonomiske håndtag på 23,5 cm og en hjuldiameter på 17,6 cm.',
+			'verdict' => 'Lille og billigt mavehjul til mave og ryg, der kommer i en kasse, så det er nemt at have med.',
 			'why'     => <<<'HTML'
-<p>Active Sports Gear Ab Wheel er det billigste mavehjul i vores udvalg. Det træner core, mave og overkrop og har ergonomiske håndtag på 23,5 cm samt en hjuldiameter på 17,6 cm. Det er altså et enkelt og stort nok hjul til at give et godt bevægelsesudslag.</p>
-<p>Med kun ét hjul kræver det lidt mere kontrol af dig, end et dobbelthjul gør, så det passer bedst til dig, der har prøvet mavehjul før, eller som er indstillet på at øve dig. Skal du bruge det jævnligt, så læg en måtte til knæene.</p>
+<p>Odin Ab Wheel er det billigste mavehjul i vores udvalg og et enkelt redskab til at træne mave og ryg. Det er lille, og da det kommer i en kasse, kan du pakke det væk eller tage det med i tasken uden, at det fylder.</p>
+<p>Det er et basisvalg til dig, der bare vil i gang og have noget at rulle med derhjemme eller på rejsen. Læg et håndklæde eller en måtte under knæene, hvis du træner fra knæstående.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have det billigste mavehjul', 'Øvede, der kan styre et enkelt hjul', 'Rejse- og kontortræning på få minutter' ],
-			'less'    => [ 'Nybegyndere, der får brug for ekstra sidestabilitet' ],
+			'good'    => [ 'Dig, der vil have det billigste mavehjul', 'Træning på farten', 'Korte træningspas derhjemme' ],
+			'less'    => [ 'Dig, der vil have en knæmåtte med i pakken' ],
 		],
 		[
 			'ean'     => '8717842020074',

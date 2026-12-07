@@ -16,17 +16,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5714605004954',
-			'price'   => 220,
-			'name'    => 'Peak Fitness Hex Håndvægt 10 kg',
+			'ean'     => '5714605004961',
+			'price'   => 315,
+			'name'    => 'Peak Fitness Hex Håndvægt 12,5 kg',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Hex håndvægt i en vægt, der fungerer til både overkrop og ben – serien går fra 2,5 til 50 kg.',
+			'verdict' => 'Hex håndvægt fra en serie, der går fra 2,5 til 50 kg – 12,5 kg giver tyngde nok til ben og ryg.',
 			'why'     => <<<'HTML'
-<p>Peak Fitness leverer hex håndvægte fra 2,5 til 50 kg, så du kan købe lige præcis den vægt, du skal bruge, og udvide, når du bliver stærkere. 10 kg er en alsidig vægt: nok til at udfordre skuldre og arme, og passende til rækninger, goblet squats og lunges.</p>
-<p>Prisen gælder for ét stykke, så du køber to, hvis du vil træne med en i hver hånd. Det er et solidt valg til hjemmegymmet, hvor du vil have mulighed for at bygge et helt sæt i samme serie.</p>
+<p>Peak Fitness har hex håndvægte i hele spændet fra 2,5 til 50 kg, så du kan vælge præcis de vægte, du mangler, og bygge videre i samme serie, når kræfterne vokser. 12,5 kg er en vægt, der for alvor kan bruges til goblet squats, lunges, rumænsk dødløft og rækninger.</p>
+<p>Prisen er for én håndvægt, så regn med at købe to, hvis du vil løfte med en i hver hånd. Har du allerede lettere vægte til skuldre og arme, er den et godt næste skridt i et hjemmegym, der skal kunne følge med i flere år.</p>
 HTML,
-			'good'    => [ 'Dig, der vil bygge et sæt i flere vægte', 'Styrketræning af hele kroppen' ],
+			'good'    => [ 'Dig, der vil bygge et sæt i flere vægte', 'Tungere øvelser for ben og ryg' ],
 			'less'    => [ 'Dig, der leder efter den allerbilligste vægt' ],
 		],
 		[

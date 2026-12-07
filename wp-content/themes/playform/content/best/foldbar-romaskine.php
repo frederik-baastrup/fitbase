@@ -44,17 +44,17 @@ HTML,
 			'less'    => [ 'Dig, der træner hårdt og vil have mange niveauer og programmer' ],
 		],
 		[
-			'ean'     => '4044163025629',
-			'slug'    => 'top-sport-colorado-foldbar-romaskine-med-vand',
-			'name'    => 'Top Sport Colorado',
+			'ean'     => '7051944222525',
+			'price'   => 7999,
+			'name'    => 'Masterfit W Row 600',
 			'role'    => 'Bedst med vandmodstand',
 			'reviews' => [],
-			'verdict' => 'Foldbar romaskine med både vand- og magnetmodstand og Kinomap – lyden af vand uden at give afkald på pladsen.',
+			'verdict' => 'Sammenklappelig vandromaskine i gummitræ med 15 træningsprogrammer og app-forbindelse til Kinomap og iConsole+.',
 			'why'     => <<<'HTML'
-<p>De fleste vandromaskiner kan ikke foldes. Top Sport Colorado kombinerer vand- og magnetisk modstand med en foldbar konstruktion, så du får den naturlige følelse og lyd af vand og samtidig kan rydde gulvet efter træning.</p>
-<p>Den er Kinomap-kompatibel og har en Smart Control-computer, så du også kan ro virtuelle ruter.</p>
+<p>Vandromaskiner er sjældent til at folde, men Masterfit W Row 600 kan klappes sammen efter brug. Så får du den bløde rofølelse fra vand, hvor modstanden følger dit tempo, uden at maskinen behøver at optage gulvet resten af dagen.</p>
+<p>Rammen er lavet af gummitræ, så den ser mere ud som et møbel end som et stykke maskinudstyr. Der er 15 træningsprogrammer at vælge imellem, og via app-forbindelsen kan du bruge Kinomap eller iConsole+, hvis du vil ro ruter eller følge dine pas over tid.</p>
 HTML,
-			'good'    => [ 'Dig, der gerne vil have vandmodstand, men ikke har plads til en fast maskine', 'Dig, der vil træne med Kinomap' ],
+			'good'    => [ 'Dig, der vil have vandmodstand i en maskine, der kan klappes sammen', 'Dig, der vil træne med programmer eller app' ],
 			'less'    => [ 'Dig, der vil have den billigste løsning' ],
 		],
 		[
@@ -80,7 +80,7 @@ HTML,
 			'reviews' => [],
 			'verdict' => 'Vandromaskine med op til 14 liter vand, Bluetooth og Kinomap – og den kan foldes og trilles væk på transporthjul.',
 			'why'     => <<<'HTML'
-<p>ASG Pace er til dig, der drømmer om lyden og følelsen af vand, men ikke har plads til en vandromaskine, der står fremme hele tiden. Den kan foldes, og med transporthjulene triller du den nemt ind i et hjørne efter træningen. Den er et billigere bud på vand i en foldbar maskine end Top Sport Colorado.</p>
+<p>ASG Pace er til dig, der drømmer om lyden og følelsen af vand, men ikke har plads til en vandromaskine, der står fremme hele tiden. Den kan foldes, og med transporthjulene triller du den nemt ind i et hjørne efter træningen. Den er et billigere bud på vand i en foldbar maskine end Masterfit W Row 600.</p>
 <p>Tanken rummer op til 14 liter vand. Modstanden følger dit tempo: jo hårdere du trækker, jo tungere føles vandet – præcis som i en rigtig båd.</p>
 <p>Med Bluetooth kan du koble maskinen til Kinomap og ro virtuelle ruter rundt i verden. Det giver variation og gør det lettere at holde motivationen oppe uge efter uge.</p>
 HTML,
