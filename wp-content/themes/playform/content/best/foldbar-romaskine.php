@@ -33,11 +33,11 @@ HTML,
 			'ean'     => '8717842025734',
 			'slug'    => 'tunturi-cardio-fit-r30-romaskine',
 			'name'    => 'Tunturi Cardio Fit R30',
-			'role'    => 'Bedst til prisen',
+			'role'    => 'Nem at folde og flytte',
 			'reviews' => [],
-			'verdict' => 'Foldbar med transporthjul og 8 modstandsniveauer – en enkel og billig vej til romaskine i en lille bolig.',
+			'verdict' => 'Foldbar med transporthjul og 8 modstandsniveauer – en enkel vej til romaskine i en lille bolig.',
 			'why'     => <<<'HTML'
-<p>Tunturi er et af de gamle mærker inden for træningsudstyr til hjemmet, og Cardio Fit R30 er en enkel model til en lav pris. Den har 8 justerbare modstandsniveauer, et pladsbesparende foldbart design med transporthjul samt ergonomisk sæde og skridsikre pedaler.</p>
+<p>Tunturi er et af de gamle mærker inden for træningsudstyr til hjemmet, og Cardio Fit R30 er en enkel og overskuelig model. Den har 8 justerbare modstandsniveauer, et pladsbesparende foldbart design med transporthjul samt ergonomisk sæde og skridsikre pedaler.</p>
 <p>Transporthjulene er vigtigere, end man tror: en romaskine, der er tung at flytte, ender med at blive stående fremme. Her folder og triller du den væk.</p>
 HTML,
 			'good'    => [ 'Dig, der skal flytte og gemme romaskinen efter hver træning', 'Begyndere og let til moderat brug' ],
@@ -74,9 +74,9 @@ HTML,
 		],
 		[
 			'ean'     => '5704796045461',
-			'price'   => 5999,
+			'price'   => 2499,
 			'name'    => 'ASG Pace',
-			'role'    => 'Billigere med vand og app',
+			'role'    => 'Bedst til prisen',
 			'reviews' => [],
 			'verdict' => 'Vandromaskine med op til 14 liter vand, Bluetooth og Kinomap – og den kan foldes og trilles væk på transporthjul.',
 			'why'     => <<<'HTML'

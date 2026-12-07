@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4044163025605',
-			'price'   => 2499,
+			'price'   => 1999,
 			'name'    => 'Top Sport S-Bike VeloFit',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

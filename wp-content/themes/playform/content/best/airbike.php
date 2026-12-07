@@ -45,7 +45,7 @@ HTML,
 		],
 		[
 			'ean'     => '5704796045492',
-			'price'   => 3999,
+			'price'   => 5999,
 			'name'    => 'ASG Airbike Pro',
 			'role'    => 'Bedst med app',
 			'reviews' => [],

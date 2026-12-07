@@ -45,7 +45,7 @@ HTML,
 		],
 		[
 			'ean'     => '7051947229705',
-			'price'   => 3749,
+			'price'   => 4999,
 			'name'    => 'Abilica Multi 970',
 			'role'    => 'Bedst til begyndere',
 			'reviews' => [],

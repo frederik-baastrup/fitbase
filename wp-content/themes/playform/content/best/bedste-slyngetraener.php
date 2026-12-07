@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0847585006870',
-			'price'   => 1723,
+			'price'   => 1722,
 			'name'    => 'TRX Home 2 Suspension Trainer Kit',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '0847585009420',
-			'price'   => 1082,
+			'price'   => 1048,
 			'name'    => 'TRX Move Slyngetræner',
 			'role'    => 'Bedst med øvelser',
 			'reviews' => [],

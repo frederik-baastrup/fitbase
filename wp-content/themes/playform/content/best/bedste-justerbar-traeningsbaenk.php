@@ -73,7 +73,7 @@ HTML,
 		],
 		[
 			'ean'     => '7051944155267',
-			'price'   => 2449,
+			'price'   => 3499,
 			'name'    => 'Masterfit 300 Justerbar Træningsbænk',
 			'role'    => 'Til varieret træning',
 			'reviews' => [],

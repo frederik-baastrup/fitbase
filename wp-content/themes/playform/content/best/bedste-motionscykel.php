@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '5704796045621',
-			'price'   => 1499,
+			'price'   => 3999,
 			'name'    => 'ASG Velofit 100 Motionscykel',
 			'role'    => 'Mest for pengene',
 			'reviews' => [],

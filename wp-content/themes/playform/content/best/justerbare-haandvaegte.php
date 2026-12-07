@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '5714237011641',
-			'price'   => 1649,
+			'price'   => 1399,
 			'name'    => 'Odin Justerbar Håndvægt 24 kg 3-i-1',
 			'role'    => 'Bedst som 3-i-1',
 			'reviews' => [],

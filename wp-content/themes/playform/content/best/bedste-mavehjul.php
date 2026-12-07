@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '0885652025553',
-			'price'   => 199,
+			'price'   => 299,
 			'name'    => 'Adidas Performance Ab Wheel',
 			'role'    => 'Bedst til at variere sværhedsgrad',
 			'reviews' => [],

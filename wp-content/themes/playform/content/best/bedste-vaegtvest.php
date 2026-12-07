@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7051944185103',
-			'price'   => 349,
+			'price'   => 899,
 			'name'    => 'Abilica Vægtvest Flexi Grå 1,25-10 kg',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

@@ -59,7 +59,7 @@ HTML,
 		],
 		[
 			'ean'     => '8717842026731',
-			'price'   => 149,
+			'price'   => 50,
 			'name'    => 'Tunturi Powerband, Let',
 			'role'    => 'Bedst med tydelig modstand',
 			'reviews' => [],

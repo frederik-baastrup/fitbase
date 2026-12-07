@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '5704796035806',
-			'price'   => 50,
+			'price'   => 79,
 			'name'    => 'Active Sports Gear Pro Træningsmåtte 1 cm',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

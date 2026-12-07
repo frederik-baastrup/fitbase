@@ -73,7 +73,7 @@ HTML,
 		],
 		[
 			'ean'     => '0885652034906',
-			'price'   => 399,
+			'price'   => 599,
 			'name'    => 'Adidas 6 mm Dobbeltsidet Yogamåtte 183 x 61 cm',
 			'role'    => 'Dobbeltsidet',
 			'reviews' => [],

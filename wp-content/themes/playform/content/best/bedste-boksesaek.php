@@ -73,7 +73,7 @@ HTML,
 		],
 		[
 			'ean'     => '0009283595081',
-			'price'   => 2299,
+			'price'   => 1999,
 			'name'    => 'Everlast Powercore Fritstående Boksepude',
 			'role'    => 'Bedst uden ophæng',
 			'reviews' => [],

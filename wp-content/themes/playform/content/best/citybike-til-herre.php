@@ -63,20 +63,20 @@ HTML,
 			'less'    => [ 'Dig, der vil have en fuldt udstyret, vedligeholdelsesfri citybike' ],
 		],
 		[
-			'ean'     => '4054571541482',
-			'eans'    => [ '4054571541482', '4054571541499', '4054571541505' ],
-			'price'   => 5499,
-			'name'    => 'Cube Nature ONE FE Herre',
-			'role'    => 'Fuldt udstyret til by og grus',
+			'ean'     => '5711278063202',
+			'eans'    => [ '5711278063202', '5711278063172', '5711278063189', '5711278063219' ],
+			'price'   => 5199,
+			'name'    => 'Norden Vik C7.7 Herre',
+			'role'    => 'Let og stilren til pendling',
 			'reviews' => [],
-			'verdict' => 'Trekkingcykel med affjedret forgaffel, brede Schwalbe-dæk, Shimano Essa 1x8 og alt udstyret monteret.',
+			'verdict' => 'Moderne citybike med let aluminiumsstel – lavet til pendling, hvor du gerne vil lidt hurtigere frem.',
 			'why'     => <<<'HTML'
-<p>Cube Nature ONE FE er en klassisk trekkingcykel, og FE står for Fully Equipped: udstyret er monteret fra start, så den kan bruges til arbejde og indkøb lige fra første tur. Den er et godt bud til dig, der kører en del på brosten, grusstier eller dårlige cykelstier.</p>
-<p>Forgaflen fra SR Suntour har 63 mm vandring og tager toppen af ujævnhederne, og de 45 mm brede Schwalbe Land Cruiser-dæk giver en stabil kørsel. Gearingen er Shimano Essa 1x8 – én klinge foran og otte gear bagpå, som er enkelt at betjene.</p>
-<p>Udvendige gear kræver lidt mere pleje end navgear, så sørg for at holde kæden ren og smurt, hvis cyklen står ude.</p>
+<p>Norden Vik er en citybike til hverdagens pendling, hvor tempoet gerne må være lidt højere. Stellet er i aluminium og holder vægten nede, så cyklen føles kvik, når du sætter i gang fra et lyskryds eller skal op ad en bakke i byen.</p>
+<p>Udtrykket er rent og nutidigt uden en masse pynt, og fokus er på en stabil, rolig kørsel. Den passer til dig, der kører samme strækning hver dag og vil have en lettere og mere moderne cykel end den klassiske model med kurv og fodbremse.</p>
+<p>Tjek gear, bremser og hvilket udstyr der er monteret i butikkens beskrivelse, før du køber, så du ved, om du selv skal tilføje bagagebærer eller lygter.</p>
 HTML,
-			'good'    => [ 'Pendling på brosten og grusveje', 'Dig, der vil have en fuldt udstyret cykel med affjedring' ],
-			'less'    => [ 'Dig, der vil have navgear og et minimum af vedligeholdelse' ],
+			'good'    => [ 'Daglig pendling i byen', 'Dig, der vil have en let og moderne citybike' ],
+			'less'    => [ 'Dig, der vil have meget udstyr og plads til oppakning' ],
 		],
 		[
 			'ean'     => '5711278051001',

@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7051943746886',
-			'price'   => 8999,
+			'price'   => 15999,
 			'name'    => 'Abilica PR 550',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

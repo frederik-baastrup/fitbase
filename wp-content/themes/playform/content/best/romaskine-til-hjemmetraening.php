@@ -59,7 +59,7 @@ HTML,
 		],
 		[
 			'ean'     => '5704796046291',
-			'price'   => 4999,
+			'price'   => 1999,
 			'name'    => 'ASG Flow Rowing',
 			'role'    => 'Lang skinne til høje',
 			'reviews' => [],

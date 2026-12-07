@@ -80,7 +80,7 @@ HTML,
 		],
 		[
 			'ean'     => '8029975999630',
-			'price'   => 9999,
+			'price'   => 12999,
 			'name'    => 'Everfit TFK 655 Slim',
 			'role'    => 'Foldbar med elektronisk stigning',
 			'reviews' => [],
