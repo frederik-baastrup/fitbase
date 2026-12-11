@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
 function playform_author_defaults(): array {
 	return [
 		'role' => 'Stifter og redaktør',
-		'bio'  => 'Bag Fitbase står Frederik Baastrup. Han samler fitnessudstyr fra de butikker, vi samarbejder med på én side og skriver købsguiderne, så det bliver lettere at sammenligne pris, specifikationer og tilbud, før du vælger.',
+		'bio'  => 'Bag Fitbase står Frederik Jensen. Han samler fitnessudstyr fra de butikker, vi samarbejder med på én side og skriver købsguiderne, så det bliver lettere at sammenligne pris, specifikationer og tilbud, før du vælger.',
 	];
 }
 
@@ -31,7 +31,7 @@ function playform_fix_author_name(): void {
 			continue;
 		}
 		$first = get_user_meta( $u->ID, 'first_name', true ) ?: 'Frederik';
-		$last  = get_user_meta( $u->ID, 'last_name', true ) ?: 'Baastrup';
+		$last  = get_user_meta( $u->ID, 'last_name', true ) ?: 'Jensen';
 		update_user_meta( $u->ID, 'first_name', $first );
 		update_user_meta( $u->ID, 'last_name', $last );
 		update_user_meta( $u->ID, 'nickname', "$first $last" );
@@ -193,13 +193,13 @@ function playform_author_profile(): void {
 	if ( (int) get_option( 'playform_author_profile' ) >= 2 || '' === playform_site( 'niche' ) ) { // uden importpluginnet kender vi hverken navn eller niche
 		return;
 	}
-	$old = [ 'Frederik Baastrup står bag Fitbase. Han samler fitnessudstyret fra de butikker, vi samarbejder med, ét sted og skriver købsguiderne, så du kan sammenligne priser, specifikationer og tilbud, før du køber.', 'Frederik Baastrup er stifter og redaktør af Fitbase. Til daglig driver han Mondae, hvor han arbejder med webdesign og digitale løsninger. Med Fitbase samler han fitnessudstyr fra de butikker, vi samarbejder med, ét sted og skriver købsguides, der gør det nemt at sammenligne priser, specifikationer og tilbud – med åbenhed om, hvordan produkterne er valgt, og hvordan siden tjener penge.' ];
-	$users = get_users( [ 'search' => 'Frederik Baastrup', 'search_columns' => [ 'display_name' ], 'number' => 1 ] )
+	$old = [ 'Frederik Jensen står bag Fitbase. Han samler fitnessudstyret fra de butikker, vi samarbejder med, ét sted og skriver købsguiderne, så du kan sammenligne priser, specifikationer og tilbud, før du køber.', 'Frederik Jensen er stifter og redaktør af Fitbase. Til daglig driver han Mondae, hvor han arbejder med webdesign og digitale løsninger. Med Fitbase samler han fitnessudstyr fra de butikker, vi samarbejder med, ét sted og skriver købsguides, der gør det nemt at sammenligne priser, specifikationer og tilbud – med åbenhed om, hvordan produkterne er valgt, og hvordan siden tjener penge.' ];
+	$users = get_users( [ 'search' => 'Frederik Jensen', 'search_columns' => [ 'display_name' ], 'number' => 1 ] )
 		?: get_users( [ 'role' => 'administrator', 'number' => 1 ] );
 	foreach ( $users as $u ) {
 		$bio = trim( (string) get_user_meta( $u->ID, 'description', true ) );
 		if ( '' === $bio || playform_author_defaults()['bio'] === $bio || in_array( $bio, $old, true ) ) {
-			update_user_meta( $u->ID, 'description', 'Frederik Baastrup har stiftet Fitbase og er sidens redaktør. På Fitbase samler han træningsudstyr fra de butikker, vi samarbejder med og skriver købsguides, der hjælper dig med at sammenligne pris, specifikationer og tilbud. Han er åben om, hvordan produkterne udvælges, og hvordan siden tjener penge.' );
+			update_user_meta( $u->ID, 'description', 'Frederik Jensen har stiftet Fitbase og er sidens redaktør. På Fitbase samler han træningsudstyr fra de butikker, vi samarbejder med og skriver købsguides, der hjælper dig med at sammenligne pris, specifikationer og tilbud. Han er åben om, hvordan produkterne udvælges, og hvordan siden tjener penge.' );
 		}
 		if ( '' === (string) get_user_meta( $u->ID, 'pf_photo', true ) ) {
 			update_user_meta( $u->ID, 'pf_photo', playform_asset( 'authors/frederik-baastrup-2.jpg' ) );
@@ -235,4 +235,48 @@ add_action(
 			sg_cachepress_purge_cache(); // billedet står på alle artikler og guides
 		}
 	}
+);
+
+/**
+ * Navneskift (11. dec. 2026, ejerens ønske): Frederik Baastrup → Frederik Jensen på alle sider. Retter brugerens
+ * navn, kaldenavn, adresse (/forfatter/frederik-jensen/) og bio én gang. Den gamle forfatteradresse sendes videre med 301.
+ */
+add_action(
+	'init',
+	static function (): void {
+		if ( get_option( 'playform_author_rename_v1' ) ) {
+			return;
+		}
+		foreach ( get_users() as $u ) {
+			if ( ! str_contains( $u->display_name . ' ' . get_user_meta( $u->ID, 'last_name', true ), 'Baastrup' ) ) {
+				continue;
+			}
+			update_user_meta( $u->ID, 'last_name', 'Jensen' );
+			update_user_meta( $u->ID, 'nickname', str_replace( 'Baastrup', 'Jensen', (string) get_user_meta( $u->ID, 'nickname', true ) ) );
+			$bio = (string) get_user_meta( $u->ID, 'description', true );
+			if ( str_contains( $bio, 'Baastrup' ) ) {
+				update_user_meta( $u->ID, 'description', str_replace( 'Baastrup', 'Jensen', $bio ) );
+			}
+			wp_update_user(
+				[
+					'ID'            => $u->ID,
+					'display_name'  => str_replace( 'Baastrup', 'Jensen', $u->display_name ),
+					'user_nicename' => str_replace( 'baastrup', 'jensen', $u->user_nicename ),
+				]
+			);
+		}
+		update_option( 'playform_author_rename_v1', 1, false );
+	},
+	20
+);
+add_action(
+	'template_redirect',
+	static function (): void {
+		$uri = (string) ( $_SERVER['REQUEST_URI'] ?? '' );
+		if ( str_contains( $uri, '/frederik-baastrup' ) && ! str_contains( $uri, '/wp-content/' ) ) {
+			wp_safe_redirect( home_url( str_replace( '/frederik-baastrup', '/frederik-jensen', $uri ) ), 301 );
+			exit;
+		}
+	},
+	1
 );

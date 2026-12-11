@@ -440,8 +440,8 @@ function playform_legacy_redirects(): array {
 		'page-sitemap.xml'                                                => home_url( '/wp-sitemap.xml' ),
 		'generelt'                                                        => home_url( '/viden/' ),
 		'viden/artikler'                                                  => home_url( '/viden/' ),
-		'om'                                                              => home_url( '/viden/forfatter/frederik-baastrup/' ),
-		'author/mondae'                                                   => home_url( '/viden/forfatter/frederik-baastrup/' ),
+		'om'                                                              => home_url( '/viden/forfatter/frederik-jensen/' ),
+		'author/mondae'                                                   => home_url( '/viden/forfatter/frederik-jensen/' ),
 	];
 }
 

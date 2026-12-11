@@ -1,7 +1,7 @@
 <?php
 /**
  * Udkast til privatlivspolitik og cookiepolitik.
- * Skrevet ud fra, hvad siden faktisk gør i dag. Ejer: Mondae (CVR 37208329) v/ Frederik Baastrup.
+ * Skrevet ud fra, hvad siden faktisk gør i dag. Ejer: Mondae (CVR 37208329) v/ Frederik Jensen.
  * Ændres teksten, så hæv PLAYFORM_LEGAL_VERSION, så siderne opdateres ved næste udrulning
  * (kun hvis redaktøren ikke selv har rettet dem – se playform_update_legal_pages()).
  */
