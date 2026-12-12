@@ -11,4 +11,9 @@ return [
 	'bedste-olympisk-vaegtstang' => 'vaegtstaenger',
 	'bedste-sjippetov' => 'sjippetov',
 	'bedste-traeningsbold' => 'traeningsbolde',
+	'bedste-vaegtskiver' => 'vaegtskiver',
+	'bedste-yogablok' => 'yogatilbehor',
+	'bedste-mavehjul' => 'tilbehor',
+	'bedste-powerband' => 'elastikker',
+	'bedste-traeningselastik' => 'elastikker',
 ];
