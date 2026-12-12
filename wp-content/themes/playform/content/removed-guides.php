@@ -38,7 +38,4 @@ return [
 	'justerbare-haandvaegte' => 'haandvaegte',
 	'bedste-slyngetraener' => 'tilbehor',
 	'bedste-battle-rope' => 'tilbehor',
-	'bedste-citybike-til-dame' => 'damecykler',
-	'citybike-til-herre' => 'herrecykler',
-	'bedste-gravelcykel' => 'herrecykler',
 ];
