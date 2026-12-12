@@ -426,7 +426,7 @@ function playform_legacy_redirects(): array {
 		'cykling'                                                         => $home,
 		'annoncoerer'                                                     => $home,
 		'sammenklappeligt-loebebaand'                                     => playform_guide_url( 'foldbart-loebebaand' ),
-		'curved-loebebaand'                                               => playform_guide_url( 'loebebaand-uden-motor' ),
+		'curved-loebebaand'                                               => '/traeningsmaskiner/lobebaand/',
 		'mini-motionscykel'                                               => playform_guide_url( 'siddecykel' ),
 		'koebsguide/fitness'                                              => playform_guide_url(),
 		'koebsguide/sport'                                                => playform_guide_url(),
