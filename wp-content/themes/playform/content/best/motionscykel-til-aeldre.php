@@ -30,18 +30,18 @@ HTML,
 			'less'    => [ 'Meget små rum – en siddecykel fylder mere i længden' ],
 		],
 		[
-			'ean'     => '5714237011764',
-			'slug'    => 'odin-rb-800-comfort-siddecykel',
-			'name'    => 'Odin RB-800 Comfort',
+			'ean'     => '8029975996592',
+			'price'   => 3299,
+			'name'    => 'Toorx BRX-R65 Comfort',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'En siddecykel designet til at være så skånsom og behagelig som muligt – til en lavere pris.',
+			'verdict' => 'Enkel siddecykel med lav indstigning og 7 kg svinghjul – til en lavere pris end de større modeller.',
 			'why'     => <<<'HTML'
-<p>Odin RB-800 Comfort er designet med fokus på at være skånsom, behagelig og effektiv. Du sidder med ryggen støttet, og bevægelsen belaster ikke knæ og hofter som løb eller gang på trapper.</p>
-<p>Butikkens beskrivelse er mest generel, så tjek mål, maksimal brugervægt og antal modstandsniveauer på produktsiden, før du køber.</p>
+<p>Toorx BRX-R65 Comfort er en siddecykel, hvor indstigningen er lav. Du skal altså ikke løfte benet højt for at komme på plads, og det gør det nemmere og mere trygt at sætte sig og rejse sig igen efter turen.</p>
+<p>Svinghjulet vejer 7 kg, hvilket passer til rolig motion i et jævnt tempo frem for hårde intervaller. Modellen er tænkt til blid træning, også i en periode med genoptræning. Tjek mål, maksimal brugervægt og antal modstandsniveauer på produktsiden, før du køber.</p>
 HTML,
-			'good'    => [ 'Skånsom daglig motion', 'Dig, der vil have en siddecykel til en lavere pris' ],
-			'less'    => [ 'Dig, der vil have mange programmer og app' ],
+			'good'    => [ 'Nem op- og nedstigning', 'Rolig, daglig motion til en lavere pris' ],
+			'less'    => [ 'Dig, der vil have programmer, app eller tung modstand' ],
 		],
 		[
 			'ean'     => '8029975806488',

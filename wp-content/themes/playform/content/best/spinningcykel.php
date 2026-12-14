@@ -32,18 +32,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have modstanden styret automatisk af apps' ],
 		],
 		[
-			'ean'     => '7051943728295',
-			'price'   => 6999,
-			'name'    => 'Abilica Racer 2.1',
+			'ean'     => '8029975999616',
+			'price'   => 3999,
+			'name'    => 'Toorx SRX 60 EVO',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Klassisk spinningcykel med 22 kg svinghjul, fastnav og støjsvag remdrift – til en lav pris.',
+			'verdict' => 'Enkel spinningcykel med 20 kg svinghjul, filtbremse med nødbremse og håndpulsmåling – til et mindre budget.',
 			'why'     => <<<'HTML'
-<p>Abilica Racer 2.1 giver dig den rigtige spinningfølelse uden at sprænge budgettet. Svinghjulet vejer 22 kg og sidder på et fastnav, så pedalerne kører rundt i ét jævnt træk – præcis som på holdtimerne. Modstanden skruer du trinløst op og ned med en manuel friktionsbremse.</p>
-<p>Cyklen har remdrift, som holder lyden nede, og det er en stor fordel, når naboen bor på den anden side af væggen. Sæde og styr justeres både vandret og lodret, og sædehøjden passer til en indvendig benlængde på 82–105 cm.</p>
-<p>Computeren viser RPM, tid, kalorier, distance og hastighed, og du kan koble et 5,3 kHz-pulsbælte på. SPD-kombipedalerne passer både til cykelsko og almindelige træningssko. Den tager brugere op til 130 kg og fylder 120 x 55 cm på gulvet.</p>
+<p>Toorx SRX 60 EVO er til dig, der vil prøve kræfter med spinning derhjemme uden at bruge mange penge. Svinghjulet på 20 kg giver et roligt og jævnt træk, og modstanden styres med en filtbremse, som også fungerer som nødbremse, hvis du hurtigt skal stoppe hjulet.</p>
+<p>Sædet er ergonomisk og kan finjusteres i små trin, så du kan finde en siddestilling, der passer til dine ben og din ryg. LCD-konsollen viser dine træningsdata, og pulsen kan du måle via sensorer i håndtagene.</p>
+<p>Husk, at en filtbremse giver lidt mere lyd end magnetisk modstand, og at filten skal skiftes med tiden. Til gengæld er det en enkel løsning, der giver en klassisk spinningfølelse.</p>
 HTML,
-			'good'    => [ 'Dig, der vil i gang med spinning derhjemme', 'Et tungt svinghjul til prisen', 'Dig med kliksko' ],
+			'good'    => [ 'Dig, der vil i gang med spinning derhjemme', 'Et mindre budget' ],
 			'less'    => [ 'Dig, der vil træne med apps eller efter watt' ],
 		],
 		[
