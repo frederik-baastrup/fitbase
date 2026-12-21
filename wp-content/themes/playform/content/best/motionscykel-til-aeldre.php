@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'liggecykel',
 	'intro'    => <<<'HTML'
 <p>Cykling er en af de mest skånsomme måder at holde kondition, muskler og led i gang på – også med alderen. En motionscykel til ældre skal dog opfylde nogle andre krav end en spinningcykel: den skal være nem at komme op på, sidde godt, stå stabilt og have en modstand, der kan starte meget let.</p>
-<p>Herunder er vores bud på de 5 bedste motionscykler til ældre hos de butikker, vi samarbejder med, lige nu – siddecykler med ryglæn og en motionscykel med lav indstigning. Nederst finder du en købsguide.</p>
+<p>Herunder er vores bud på de 5 bedste motionscykler til ældre hos de butikker, vi samarbejder med, lige nu – siddecykler med ryglæn og motionscykler med lav indstigning. Nederst finder du en købsguide.</p>
 HTML,
 	'picks'    => [
 		[
@@ -30,18 +30,18 @@ HTML,
 			'less'    => [ 'Meget små rum – en siddecykel fylder mere i længden' ],
 		],
 		[
-			'ean'     => '8029975996592',
-			'price'   => 3299,
-			'name'    => 'Toorx BRX-R65 Comfort',
-			'role'    => 'Bedst til prisen',
+			'ean'     => '8717842036679',
+			'price'   => 4995,
+			'name'    => 'Tunturi Signature F20',
+			'role'    => 'Enkel med lav indstigning',
 			'reviews' => [],
-			'verdict' => 'Enkel siddecykel med lav indstigning og 7 kg svinghjul – til en lavere pris end de større modeller.',
+			'verdict' => 'Stabil og brugervenlig motionscykel med lav indstigning og 8 niveauer manuel magnetmodstand – lavet til let træning og genoptræning.',
 			'why'     => <<<'HTML'
-<p>Toorx BRX-R65 Comfort er en siddecykel, hvor indstigningen er lav. Du skal altså ikke løfte benet højt for at komme på plads, og det gør det nemmere og mere trygt at sætte sig og rejse sig igen efter turen.</p>
-<p>Svinghjulet vejer 7 kg, hvilket passer til rolig motion i et jævnt tempo frem for hårde intervaller. Modellen er tænkt til blid træning, også i en periode med genoptræning. Tjek mål, maksimal brugervægt og antal modstandsniveauer på produktsiden, før du køber.</p>
+<p>Tunturi Signature F20 er til dig, der vil have en enkel motionscykel uden mange knapper og menuer. Indstigningen er lav, så du ikke skal svinge benet højt over stellet, og det gør det mere trygt at sætte sig og stå af igen efter turen.</p>
+<p>Modstanden er magnetisk og stilles manuelt i 8 niveauer – nok til rolig daglig motion og til at skrue lidt op, når kræfterne kommer. Cyklen er tænkt til begyndere og genoptræning, og pedalerne og det ergonomiske sæde er lavet med komforten i fokus.</p>
 HTML,
-			'good'    => [ 'Nem op- og nedstigning', 'Rolig, daglig motion til en lavere pris' ],
-			'less'    => [ 'Dig, der vil have programmer, app eller tung modstand' ],
+			'good'    => [ 'Nem op- og nedstigning', 'Rolig, daglig motion uden besvær' ],
+			'less'    => [ 'Dig, der vil have ryglæn, programmer eller app' ],
 		],
 		[
 			'ean'     => '8029975806488',

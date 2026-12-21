@@ -16,15 +16,15 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8717842036532',
-			'slug'    => 'tunturi-signature-e60-motionscykel',
-			'name'    => 'Tunturi Signature E60',
+			'ean'     => '8717842036518',
+			'price'   => 7499,
+			'name'    => 'Tunturi Signature E50',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => '48 modstandsniveauer, 26 programmer og en Bluetooth-skærm med Zwift og Tunturi Routes – plus lav indstigning.',
+			'verdict' => 'Bluetooth AI-skærm med Zwift og Tunturi Routes, 48 modstandsniveauer, 26 programmer og lav indstigning.',
 			'why'     => <<<'HTML'
-<p>Tunturi Signature E60 er en alsidig motionscykel, der passer til hele familien. Har den 48 modstandsniveauer og 26 programmer, en Bluetooth-skærm med integration til Tunturi Routes og Zwift, en ekstra stor Comfort+-sadel, et justerbart Multigrip+-styr samt lav indstigning og vægtede pedaler.</p>
-<p>Den lave indstigning og de mange niveauer gør den nem at komme i gang på, mens Zwift-integrationen giver motivation, når du vil træne mere målrettet.</p>
+<p>Tunturi Signature E50 rammer en god balance mellem udstyr og pris, og den er nem at dele i en familie med forskellige behov. Skærmen har Bluetooth og arbejder sammen med både Zwift og Tunturis egen app, Tunturi Routes, så du kan vælge mellem virtuelle ture og mere strukturerede træningspas.</p>
+<p>Med 48 modstandsniveauer og 26 programmer er der plads til at starte roligt og stadig have noget at gå efter, når formen bliver bedre. Den lave indstigning og de vægtede pedaler gør det let at komme op og i gang, uanset om du er nybegynder eller har trænet i årevis.</p>
 HTML,
 			'good'    => [ 'Familier, hvor flere skal bruge cyklen', 'Dig, der vil træne med Zwift', 'Nem op- og nedstigning' ],
 			'less'    => [ 'Dig, der vil have den billigste vej til app-træning' ],
@@ -44,17 +44,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange indbyggede programmer' ],
 		],
 		[
-			'ean'     => '8717842036549',
-			'price'   => 9999,
-			'name'    => 'Tunturi Signature E80',
+			'ean'     => '8029975996134',
+			'price'   => 11999,
+			'name'    => 'Toorx BRX 3000 Ergometercykel',
 			'role'    => 'Bedst til seriøs træning',
 			'reviews' => [],
-			'verdict' => 'Induktionsbremse med 48 modstandsniveauer og et Bluetooth AI-display med farvekoder, apps og holder til tablet.',
+			'verdict' => 'Ergometercykel med 16 kg svinghjul, 32 digitale modstandstrin, watt- og pulsprogrammer og Bluetooth til apps.',
 			'why'     => <<<'HTML'
-<p>Tunturi Signature E80 er til dig, der træner meget og vil have mange trin at skrue op og ned i. Modstanden kommer fra en induktionsbremse med 48 niveauer, og den kræver ingen vedligeholdelse, så du kan bruge tiden på at cykle.</p>
-<p>Displayet har Bluetooth og farvekoder, så du hurtigt kan se, hvor hårdt du arbejder, og det kan forbindes med apps. Tabletten har sin egen holder, og sæde og pedaler fra Comfort+-serien gør lange pas mere behagelige. Den ligger i den dyre ende af udvalget, så den giver mest mening, hvis cyklen er din primære konditionsmaskine.</p>
+<p>Toorx BRX 3000 er til dig, der bruger cyklen som din vigtigste konditionsmaskine og træner mange gange om ugen. Svinghjulet vejer 16 kg, og modstanden kan stilles i 32 digitale trin, så der er god plads til både rolige ture og hårde intervaller.</p>
+<p>Programvalget er stort og rummer både watt- og pulsstyret træning (HRC), og pulsen kan måles trådløst. Bluetooth og app-integration gør det muligt at følge træningen på telefon eller tablet, mens det justerbare sæde og de store pedaler gør lange pas mere behagelige. Den ligger i den dyre ende af udvalget, så den giver mest mening, hvis du træner hårdt og ofte.</p>
 HTML,
-			'good'    => [ 'Dig, der træner hårdt og ofte', 'Træning med apps og tablet', 'Lange pas i sadlen' ],
+			'good'    => [ 'Dig, der træner hårdt og ofte', 'Træning efter watt og puls', 'Lange pas i sadlen' ],
 			'less'    => [ 'Dig med et begrænset budget' ],
 		],
 		[
