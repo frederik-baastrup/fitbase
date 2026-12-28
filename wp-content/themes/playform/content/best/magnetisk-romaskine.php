@@ -16,18 +16,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5714237018770',
-			'slug'    => 'odin-r920-horisont-romaskine',
-			'name'    => 'Odin R920 Horisont',
+			'ean'     => '8029975805641',
+			'price'   => 4999,
+			'name'    => 'Toorx RWX-200',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Stor 15,6" farveskærm, elektronisk styret magnetmodstand og en lang aluminiumsskinne – meget romaskine for pengene.',
+			'verdict' => 'Magnetmodstand kombineret med luft, 12 niveauer, skinne i aluminium og et stel, der kan foldes sammen – et godt allround-valg i mellemklassen.',
 			'why'     => <<<'HTML'
-<p>Odin R920 Horisont er den mest veludstyrede magnetiske romaskine i mellemklassen hos vores butikker. Har den en 15,6" farveskærm, der samler dine træningsdata foran dig, og modstanden styres elektronisk, så du kan skifte niveau uden at røre et håndtag.</p>
-<p>Den lange skinne i aluminium giver sædet en jævn bevægelse, og det er netop skinnen, der afgør, om høje personer kan strække benene helt ud. Er du over gennemsnitshøjde, er det en af de første ting, du skal kigge efter – og her er den fremhævet som en styrke.</p>
+<p>Toorx RWX-200 blander magnetmodstand med luftmodstand. Magneten giver dig 12 faste niveauer at vælge imellem, mens luften gør, at trækket bliver tungere, jo kraftigere du tager fat. Resultatet er en rooplevelse, der ligger tættere på en rigtig båd end en ren magnetmaskine, uden at du mister muligheden for at styre belastningen præcist.</p>
+<p>Skinnen er i aluminium, og sædet kører på kuglelejer, hvilket er med til at give en jævn bevægelse frem og tilbage. Konsollen er en LCD-skærm, der kan bruges sammen med pulsmåling, og når du er færdig, kan maskinen foldes sammen, så den fylder mindre i stuen eller på værelset. Tjek skinnens længde og den maksimale brugervægt på produktsiden, hvis du er høj eller tung.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en stor skærm med overblik over træningen', 'Dig, der vil skifte modstand hurtigt under intervaller', 'Høje brugere, der har brug for en lang skinne' ],
-			'less'    => [ 'Dig, der vil have den naturlige følelse af vand eller luft', 'Dig med et meget lille budget' ],
+			'good'    => [ 'Dig, der vil have et træk, der minder om at ro på vandet', 'Dig, der vil kunne folde maskinen sammen efter brug' ],
+			'less'    => [ 'Dig, der vil have den mest lydsvage løsning – luftmodstand giver et sus, som ren magnet ikke gør' ],
 		],
 		[
 			'ean'     => '5714237003820',

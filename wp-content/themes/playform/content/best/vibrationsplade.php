@@ -37,7 +37,7 @@ HTML,
 			'reviews' => [],
 			'verdict' => 'Vibrationstræner med 99 hastighedsniveauer, 9 automatiske programmer og fjernbetjening – kompakt og nem at opbevare.',
 			'why'     => <<<'HTML'
-<p>ASG V30 er den billigste vibrationsplade i vores udvalg, men den kan overraskende meget. Du får 99 hastighedsniveauer og 9 automatiske programmer, så du ikke selv skal planlægge hvert pas, og en praktisk fjernbetjening.</p>
+<p>ASG V30 holder prisen nede, men den kan overraskende meget. Du får 99 hastighedsniveauer og 9 automatiske programmer, så du ikke selv skal planlægge hvert pas, og en praktisk fjernbetjening.</p>
 <p>Designet er kompakt, så pladen er nem at stille væk, og det gør den til et godt valg i små boliger. Den er et godt sted at starte, hvis du vil prøve vibrationstræning uden at binde mange penge.</p>
 HTML,
 			'good'    => [ 'Dig, der vil prøve vibrationstræning billigt', 'Små boliger', 'Dig, der vil have automatiske programmer' ],
@@ -58,18 +58,19 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange finjusteringer og ekstra funktioner' ],
 		],
 		[
-			'ean'     => '8717842033135',
-			'price'   => 2999,
-			'name'    => 'Tunturi V10',
-			'role'    => 'Bedst til skånsom træning',
+			'ean'     => '5704796051677',
+			'eans'    => [ '5704796051677', '5704796051684' ],
+			'price'   => 2499,
+			'name'    => 'ASG Studio Comfort',
+			'role'    => 'Bedst med display og fjernbetjening',
 			'reviews' => [],
-			'verdict' => 'Vibrationstræner med 30 hastigheder, 3 programmer, skånsomt svingningssystem med lav rygbelastning og aftagelig stol.',
+			'verdict' => 'Kompakt vibrationstræner med 200 W motor, 99 hastighedsniveauer, 9 programmer, display og fjernbetjening.',
 			'why'     => <<<'HTML'
-<p>Tunturi V10 har et skånsomt svingningssystem med lav rygbelastning, hvilket gør den interessant for dig, der vil have en blid start. Du kan vælge mellem 30 hastigheder og 3 programmer og dosere intensiteten efter dagsformen.</p>
-<p>Designet er kompakt, og den aftagelige stol giver ekstra variation: Du kan sidde på den og bruge pladen på en anden måde. Det er et godt bud til dig, der vil have en enkel plade med fokus på komfort.</p>
+<p>ASG Studio Comfort samler det, de fleste har brug for i en vibrationsplade til hjemmet: en motor på 200 W, 99 hastighedsniveauer og 9 programmer. Det giver dig plads til at starte meget roligt og skrue gradvist op, efterhånden som du vænner dig til at stå på pladen.</p>
+<p>Displayet viser, hvad du har valgt, og med fjernbetjeningen kan du skifte hastighed eller program uden at træde af pladen. Formatet er kompakt, så den er nem at stille væk mellem træningerne. Tjek maks. brugervægt og mål på produktsiden, før du bestiller.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en blid og skånsom plade', 'Dig, der vil kunne sidde på stolen', 'Dig, der vil have en plade med fokus på komfort' ],
-			'less'    => [ 'Dig, der vil have mange programmer' ],
+			'good'    => [ 'Dig, der vil styre pladen med fjernbetjening og se indstillingerne på et display', 'Dig, der vil have mange trin at bygge op over' ],
+			'less'    => [ 'Dig, der vil have en plade med en særlig skånsom svingning eller et sæde' ],
 		],
 		[
 			'ean'     => '5714241016229',
