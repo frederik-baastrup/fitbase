@@ -224,6 +224,17 @@ while ( have_posts() ) :
 	<div class="prose" id="om">
 		<h2>Om produktet</h2>
 		<?php
+		$fits = playform_fits( $cat_slug, $product->get_name(), $feed_txt, $attrs, (float) $d['price'] );
+		if ( $fits['yes'] ) :
+			?>
+			<div class="pc">
+				<div class="pc__box"><h3>Egner sig til dig, der</h3><ul><?php foreach ( $fits['yes'] as $x ) : ?><li><span class="pc__plus" aria-hidden="true">+</span><?php echo esc_html( $x ); ?></li><?php endforeach; ?></ul></div>
+				<?php if ( $fits['no'] ) : ?>
+					<div class="pc__box"><h3>Vælg noget andet, hvis du</h3><ul><?php foreach ( $fits['no'] as $x ) : ?><li><span class="pc__minus" aria-hidden="true">–</span><?php echo esc_html( $x ); ?></li><?php endforeach; ?></ul></div>
+				<?php endif; ?>
+			</div>
+			<?php
+		endif;
 		if ( $text ) {
 			the_content();
 			echo '<p class="ai-note">Beskrivelsen er udarbejdet med AI på grundlag af butikkens produktdata, og tallene er kontrolleret automatisk.</p>';

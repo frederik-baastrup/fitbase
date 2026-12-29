@@ -14,6 +14,7 @@ require_once __DIR__ . '/inc/navigation.php';
 require_once __DIR__ . '/inc/permalinks.php';
 require_once __DIR__ . '/inc/search.php';
 require_once __DIR__ . '/inc/helpers.php';
+require_once __DIR__ . '/inc/fits.php';
 require_once __DIR__ . '/inc/go.php';
 require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/catalog-js.php';
