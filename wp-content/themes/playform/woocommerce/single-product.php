@@ -225,22 +225,30 @@ while ( have_posts() ) :
 		<h2>Om produktet</h2>
 		<?php
 		$fits = playform_fits( $cat_slug, $product->get_name(), $feed_txt, $attrs, (float) $d['price'] );
+		ob_start();
 		if ( $fits['yes'] ) :
 			?>
-			<div class="pc">
-				<div class="pc__box"><h3>Egner sig til dig, der</h3><ul><?php foreach ( $fits['yes'] as $x ) : ?><li><span class="pc__plus" aria-hidden="true">+</span><?php echo esc_html( $x ); ?></li><?php endforeach; ?></ul></div>
+			<div class="fit<?php echo $fits['no'] ? '' : ' fit--one'; ?>">
+				<div class="fit__col">
+					<h3 class="fit__h">Egner sig til dig, der</h3>
+					<ul class="fit__list"><?php foreach ( $fits['yes'] as $x ) : ?><li><?php echo playform_icon( 'check', 18, 1.8 ); // phpcs:ignore ?><span><?php echo esc_html( $x ); ?></span></li><?php endforeach; ?></ul>
+				</div>
 				<?php if ( $fits['no'] ) : ?>
-					<div class="pc__box"><h3>Vælg noget andet, hvis du</h3><ul><?php foreach ( $fits['no'] as $x ) : ?><li><span class="pc__minus" aria-hidden="true">–</span><?php echo esc_html( $x ); ?></li><?php endforeach; ?></ul></div>
+				<div class="fit__col fit__col--no">
+					<h3 class="fit__h">Vælg noget andet, hvis du</h3>
+					<ul class="fit__list"><?php foreach ( $fits['no'] as $x ) : ?><li><?php echo playform_icon( 'close', 18, 1.6 ); // phpcs:ignore ?><span><?php echo esc_html( $x ); ?></span></li><?php endforeach; ?></ul>
+				</div>
 				<?php endif; ?>
 			</div>
 			<?php
 		endif;
+		$fit_html = ob_get_clean();
 		if ( $text ) {
 			the_content();
+			echo $fit_html; // phpcs:ignore
 			echo '<p class="ai-note">Beskrivelsen er udarbejdet med AI på grundlag af butikkens produktdata, og tallene er kontrolleret automatisk.</p>';
 		} else {
-			// Butikkens egen tekst vises ikke (duplicate content) – kun vores egne tekster.
-			echo '<p class="muted">Vi er ved at skrive vores egen beskrivelse af produktet. Indtil da finder du butikkens oplysninger under Specifikationer.</p>';
+			echo $fit_html; // phpcs:ignore – butikkens egen tekst vises ikke (duplicate content), kun vores egen
 		}
 		$pros = array_filter( (array) get_post_meta( $id, '_pf_pros', true ) );
 		$cons = array_filter( (array) get_post_meta( $id, '_pf_cons', true ) );
@@ -258,6 +266,9 @@ while ( have_posts() ) :
 	</div>
 	<?php
 	$about_html = ob_get_clean();
+	if ( ! $text && ! $fit_html && ! $pros && ! $cons ) {
+		$about_html = ''; // intet at vise endnu: ingen tom overskrift
+	}
 
 	ob_start();
 	?>
