@@ -440,7 +440,7 @@ function playform_legacy_redirects(): array {
 		'page-sitemap.xml'                                                => home_url( '/wp-sitemap.xml' ),
 		'generelt'                                                        => home_url( '/viden/' ),
 		'viden/artikler'                                                  => home_url( '/viden/' ),
-		'om'                                                              => home_url( '/viden/forfatter/frederik-jensen/' ),
+		'om'                                                              => home_url( '/om-os/' ),
 		'author/mondae'                                                   => home_url( '/viden/forfatter/frederik-jensen/' ),
 	];
 }

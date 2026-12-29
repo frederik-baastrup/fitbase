@@ -1867,3 +1867,11 @@ html { scroll-behavior: smooth; }
 	.fit { grid-template-columns: minmax(0, 1fr); gap: 20px; margin: 20px 0; padding: 20px; }
 	.fit__col--no { padding-top: 20px; border-top: 1px solid rgba(0, 0, 0, .08); }
 }
+
+/* Om-siden (inc/about.php) */
+.about__who { display: flex; align-items: center; gap: 20px; margin: 16px 0 20px; }
+.about__who > div { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.about__who b { font-size: 18px; font-weight: 600; color: var(--ink); }
+.about__who span:not(.avatar-pf) { font-size: 14px; color: var(--muted-2, var(--muted)); }
+.about__who a { margin-top: 6px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.about .specs { margin-top: 24px; }
