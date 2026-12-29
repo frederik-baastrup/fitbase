@@ -231,7 +231,10 @@ function playform_run_upgrades(): void {
 	playform_fix_incline_attr();
 	playform_guide_topics();
 	if ( class_exists( '\Playform\Feeds\Sales' ) ) {
-		\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) ); // kontrollerede førpriser
+		// Tungt trin (alle tilbud): i cron, ellers bliver opdateringen afbrudt og starter forfra hvert 5. minut (29. dec. 2026).
+		if ( ! wp_next_scheduled( 'playform_sales_refresh' ) ) {
+			wp_schedule_single_event( time() + 30, 'playform_sales_refresh' );
+		}
 	}
 	playform_update_text( 'saadan-tjener-vi-penge', '<p>Som tilbud viser vi kun butikkernes egne tilbud, og kun i højst 14 dage. Vi viser aldrig butikkernes førpriser eller rabatter i procent.</p>', '<p>Som tilbud viser vi kun butikkernes egne tilbud, og kun i højst 14 dage. Vi viser ikke butikkernes egne førpriser. En overstreget førpris viser vi kun, når vi selv har fulgt prisen hos butikken i de 30 dage før tilbuddet, og den er den laveste pris i perioden.</p>' );
 	playform_update_text( 'saadan-tjener-vi-penge', '<p>Som tilbud viser vi kun butikkernes egne tilbud, og kun i højst 14 dage. Vi viser ikke butikkernes egne førpriser. En overstreget førpris viser vi kun, når vi selv har fulgt prisen hos butikken i de 30 dage før tilbuddet, og den er den laveste pris i perioden.</p>', '<p>Som tilbud viser vi kun butikkernes egne tilbud, og kun i højst 14 dage. Har vi selv fulgt prisen hos butikken i de 30 dage før tilbuddet, viser vi den laveste pris i perioden som førpris. Ellers viser vi butikkens egen førpris, tydeligt mærket som butikkens. Tjek altid den endelige pris hos butikken.</p>' );
@@ -1106,4 +1109,15 @@ add_action(
 		}
 	},
 	42
+);
+
+// Kontrollerede førpriser efter en udrulning (planlægges i playform_run_upgrades()).
+add_action(
+	'playform_sales_refresh',
+	static function (): void {
+		if ( class_exists( '\\Playform\\Feeds\\Sales' ) ) {
+			@set_time_limit( 0 ); // phpcs:ignore
+			\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) );
+		}
+	}
 );
