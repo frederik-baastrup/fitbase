@@ -7,12 +7,12 @@ defined( 'ABSPATH' ) || exit;
 return [
 	'slug'     => 'bedste-gravelcykel',
 	'keyword'  => 'gravelcykel',
-	'title'    => 'Bedste gravelcykel: Vores bud på de 5 bedste',
-	'excerpt'  => 'Gravelcykel til grusveje, skovstier og asfalt: Her er vores bud på de 5 bedste og en guide til gear, dæk, bremser og stel, så du vælger den rigtige.',
+	'title'    => 'Bedste gravelcykel: Vores bud på de 3 bedste',
+	'excerpt'  => 'Gravelcykel til grusveje, skovstier og asfalt: Her er vores bud på de 3 bedste og en guide til gear, dæk, bremser og stel, så du vælger den rigtige.',
 	'more_cat' => 'herrecykler',
 	'intro'    => <<<'HTML'
 <p>Gravelcyklen er cyklen til dig, der ikke vil vælge mellem landevej og skovsti. Brede dæk giver tryghed og komfort på grus, mens stellet og styret stadig gør den hurtig nok på asfalt. Den kan bruges til pendling om mandagen og en længere tur ad skovveje i weekenden.</p>
-<p>Udvalget er dog stort, og der er stor forskel på de mere hybridprægede modeller med fladt styr og de mere sportslige med flere gear. Her er vores bud på de 5 bedste gravelcykler hos de butikker, vi samarbejder med lige nu – fra den prisvenlige dame-gravel til modeller med 1x11 gear og en hybrid med 18 gear. Nederst i guiden gennemgår vi, hvad du skal tænke på ved gear, dæk, bremser og stel, og vi svarer på de spørgsmål, de fleste stiller.</p>
+<p>Udvalget er dog stort, og der er stor forskel på de mere hybridprægede modeller med fladt styr og de mere sportslige med flere gear. Her er vores bud på de 3 bedste gravelcykler hos de butikker, vi samarbejder med lige nu – fra en model med 1x11 gear til en hybrid med 18 gear og en model med 2x9 gear. Nederst i guiden gennemgår vi, hvad du skal tænke på ved gear, dæk, bremser og stel, og vi svarer på de spørgsmål, de fleste stiller.</p>
 HTML,
 	'picks'    => [
 		[
@@ -28,34 +28,6 @@ HTML,
 HTML,
 			'good'    => [ 'Dig, der vil have én cykel til både hverdag og ture', 'Enkelt gearsystem' ],
 			'less'    => [ 'Dig, der vil have et traditionelt buet racerstyr' ],
-		],
-		[
-			'ean'     => '5707965303560',
-			'price'   => 4399,
-			'name'    => 'MBK Octane Gravel Urban Dame 7g',
-			'role'    => 'Bedst til budgettet',
-			'reviews' => [],
-			'verdict' => 'Allround-cykel til både hverdag og fritid, der kombinerer gravelcyklens offroad-egenskaber med komfort fra en sportscykel.',
-			'why'     => <<<'HTML'
-<p>MBK Octane Gravel Urban er en allround-cykel til brug hele året, både i hverdagen og i fritiden. Den kombinerer gravelcyklens offroad-egenskaber med komfort fra en sportscykel, og det gør den til en god første gravelcykel.</p>
-<p>Den har 7 gear, hvilket er nok til de fleste ture i fladt terræn. Prisen er den laveste i guiden, og den er en dame-model.</p>
-HTML,
-			'good'    => [ 'Dig, der vil prøve gravel uden stor udgift', 'Hverdagsbrug og weekendture i fladt terræn' ],
-			'less'    => [ 'Dig, der vil have mange gear og en mere sportslig cykel' ],
-		],
-		[
-			'ean'     => '5707965339040',
-			'price'   => 6699,
-			'name'    => 'Principia Gravel H10 Dame 2x9g',
-			'role'    => 'Bedst til damer',
-			'reviews' => [],
-			'verdict' => 'Alsidig dame-gravelcykel til hverdag, pendling og fritidskørsel med brede dæk og fladt MTB-styr.',
-			'why'     => <<<'HTML'
-<p>Principia Gravel H10 er en alsidig gravelcykel til dig, der vil have én cykel, der kan det hele: hverdag, pendling og fritidskørsel. De brede dæk giver tryghed og kontrol på alt fra grus og skovstier til asfalt og cykelstier året rundt.</p>
-<p>Med 2x9 gear har du to kædeblade foran og ni bagpå, så du får et bredere gearområde at vælge imellem, når terrænet skifter. Den findes som dame-model.</p>
-HTML,
-			'good'    => [ 'Pendling og weekendture i varieret terræn', 'Dig, der vil have et bredere gearområde' ],
-			'less'    => [ 'Dig, der foretrækker et enkelt gearsystem' ],
 		],
 		[
 			'ean'     => '5712700025249',
@@ -80,7 +52,7 @@ HTML,
 			'verdict' => 'Gravelcykel med 2x9 gear og brede dæk, der giver tryghed og kontrol på grus, skovstier og asfalt.',
 			'why'     => <<<'HTML'
 <p>Principia Gravel H10 Herre er en alsidig gravelcykel til dig, der vil have én cykel til både hverdag, pendling og fritidskørsel. De brede dæk giver tryghed og kontrol på alt fra grus og skovstier til asfalt og cykelstier året rundt.</p>
-<p>2x9 gear giver dig et bredt udvalg af gear, så du kan køre både stejle stigninger og lange flade strækninger. Prisen er højere end H10-modellen med dame-stel, så sammenlign de to, før du vælger.</p>
+<p>2x9 gear giver dig et bredt udvalg af gear, så du kan køre både stejle stigninger og lange flade strækninger. Prisen er den højeste i guiden, så sammenlign med de to andre modeller, før du vælger.</p>
 HTML,
 			'good'    => [ 'Længere ture med varierede terræn', 'Dig, der vil have flere gear at vælge imellem' ],
 			'less'    => [ 'Dig, der vil have det billigste valg' ],
