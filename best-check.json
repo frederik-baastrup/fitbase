@@ -1,0 +1,557 @@
+{
+    "checked": "2026-12-28 05:30:37",
+    "site": "https:\/\/fitbase.dk\/",
+    "articles": [
+        {
+            "slug": "foldbart-loebebaand",
+            "title": "Bedste foldbare løbebånd: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/foldbart-loebebaand\/",
+            "issues": [
+                {
+                    "type": "review",
+                    "nr": 1,
+                    "message": "Anmeldelseslink (Garage Gym Reviews) findes ikke længere (404): https:\/\/www.garagegymreviews.com\/sole-f63-treadmill-review"
+                }
+            ]
+        },
+        {
+            "slug": "loebebaand-med-stigning",
+            "title": "Bedste løbebånd med stigning: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/loebebaand-med-stigning\/",
+            "issues": [
+                {
+                    "type": "review",
+                    "nr": 1,
+                    "message": "Anmeldelseslink (Garage Gym Reviews) findes ikke længere (404): https:\/\/www.garagegymreviews.com\/sole-f85-review"
+                },
+                {
+                    "type": "review",
+                    "nr": 2,
+                    "message": "Anmeldelseslink (Garage Gym Reviews) findes ikke længere (404): https:\/\/www.garagegymreviews.com\/nordictrack-x24-treadmill-review"
+                }
+            ]
+        },
+        {
+            "slug": "magnetisk-romaskine",
+            "title": "Bedste magnetiske romaskine: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/magnetisk-romaskine\/",
+            "issues": [
+                {
+                    "type": "product",
+                    "nr": 1,
+                    "role": "Bedst samlet",
+                    "name": "Odin R920 Horisont",
+                    "message": "Odin R920 Horisont er ikke på lager",
+                    "alternatives": [
+                        {
+                            "ean": "7051944222518",
+                            "slug": "elite-wr-900-romaskine",
+                            "name": "Elite WR 900 Romaskine",
+                            "brand": "Abilica",
+                            "price": 7999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Abilica Elite WR 900 romaskine med vand- og magnetmodstand, 32 modstandsniveauer, Bluetooth, Kinomap og FitShow. Til effektiv og varieret hjemmetræning."
+                        },
+                        {
+                            "ean": "",
+                            "slug": "titan-life-rower-r65",
+                            "name": "TITAN LIFE Rower R65",
+                            "brand": "TITAN LIFE",
+                            "price": 4999,
+                            "shop": "den-intelligente-krop",
+                            "attributes": {
+                                "foldable": true,
+                                "0": ""
+                            },
+                            "description": "TITAN LIFE Rower R65 er en kraftig romaskine med b&aring;de luft og magnetisk modstand.Romaskinen er b&aring;de foldbar og flytbar med sine transporthjul.Luftmodstanden giver dig en bedre oplevelse, og den magnetiske funktion g&oslash;r den ve"
+                        },
+                        {
+                            "ean": "8029975805641",
+                            "slug": "toorx-rwx-200-romaskine",
+                            "name": "Toorx RWX-200 Romaskine",
+                            "brand": "Toorx",
+                            "price": 4999,
+                            "shop": "fitnessshoppen",
+                            "attributes": {
+                                "foldable": true,
+                                "0": ""
+                            },
+                            "description": "✔ Kombineret luft- og magnetmodstand giver en naturlig rooplevelse✔ 12 modstandsniveauer og pulskompatibel LCD-konsol✔ Foldbart design med aluminiumskinne og kuglelejesæde"
+                        },
+                        {
+                            "ean": "5704796045584",
+                            "slug": "active-sports-gear-cambridge-100-romaskine",
+                            "name": "Active Sports Gear Cambridge 100 Romaskine",
+                            "brand": "",
+                            "price": 3999,
+                            "shop": "fitnessshoppen",
+                            "attributes": {
+                                "foldable": true,
+                                "0": ""
+                            },
+                            "description": "✔ Magnetmodstand med 16 niveauer✔ Skinne i stål og aluminium✔ Foldbar romaskine med transporthjul"
+                        },
+                        {
+                            "ean": "7051944157193",
+                            "slug": "premium-rower-95-romaskine",
+                            "name": "Premium Rower 95 Romaskine",
+                            "brand": "Abilica",
+                            "price": 9999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Kraftig romaskine med luft- og magnetmodstand, Power Zones og app-tilslutning. Perfekt til CrossFit, HYROX og hjemmetræning."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "motionscykel-til-aeldre",
+            "title": "Bedste motionscykel til ældre: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/motionscykel-til-aeldre\/",
+            "issues": [
+                {
+                    "type": "product",
+                    "nr": 2,
+                    "role": "Bedst til prisen",
+                    "name": "Toorx BRX-R65 Comfort",
+                    "message": "Toorx BRX-R65 Comfort er ikke på lager",
+                    "alternatives": [
+                        {
+                            "ean": "8029975970196",
+                            "slug": "everfit-welly-e-combi-sidde-haandcykel",
+                            "name": "Everfit Welly E Combi Sidde\/Håndcykel",
+                            "brand": "Everfit",
+                            "price": 2699,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Træn både dine arme og dine ben"
+                        },
+                        {
+                            "ean": "8717842036716",
+                            "slug": "tunturi-cardio-fit-m45-pedaltraener",
+                            "name": "Tunturi Cardio Fit M45 Pedaltræner",
+                            "brand": "Tunturi",
+                            "price": 1799,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ Stabil med brede stabilisatorer og anti-slip fødder✔ Aftagelig skærm og Bluetooth med Tunturi Routes-integration✔ Let og kompakt - nem at bruge, flytte og opbevare"
+                        },
+                        {
+                            "ean": "8029975970172",
+                            "slug": "everfit-welly-e-plus-siddecykel",
+                            "name": "Everfit Welly E Plus Siddecykel",
+                            "brand": "Everfit",
+                            "price": 1699,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ Skånsom træning - ingen modstand, ideel til genoptræning✔ Sikker i brug - eksklusiv sikkerhedsstop-funktion✔ Træn både ben og arme - kan bruges på gulv eller bord✔ Let at håndtere - kun 7 kg, nem at flytte og opbevare"
+                        },
+                        {
+                            "ean": "8717842036709",
+                            "slug": "tunturi-cardio-fit-m40-siddecykel",
+                            "name": "Tunturi Cardio Fit M40 Siddecykel",
+                            "brand": "Tunturi",
+                            "price": 1599,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ Stabil mini bike til genoptræning, seniorer og hjemmebrug✔ Vægtbalancerede pedaler med stropper for nem og sikker start✔ Bluetooth og Tunturi Routes for motiverende træning✔ Let, kompakt og nem at transportere med bærehåndtag"
+                        },
+                        {
+                            "ean": "8717842031612",
+                            "slug": "tunturi-cardio-fit-d10-pedaltraener",
+                            "name": "Tunturi Cardio Fit D10 Pedaltræner",
+                            "brand": "Tunturi",
+                            "price": 1599,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ Kompakt pedaltræner til kontor og hjem✔ Justerbar modstand til let og moderat træning✔ Indbygget display til overblik over aktivitet"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "motionscykel-med-bluetooth",
+            "title": "Bedste motionscykel med Bluetooth: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/motionscykel-med-bluetooth\/",
+            "issues": [
+                {
+                    "type": "product",
+                    "nr": 1,
+                    "role": "Bedst samlet",
+                    "name": "Tunturi Signature E60",
+                    "message": "Tunturi Signature E60 er ikke på lager",
+                    "alternatives": [
+                        {
+                            "ean": "7051943748248",
+                            "slug": "abilica-b-900-motionscykel",
+                            "name": "Abilica B 900 Motionscykel",
+                            "brand": "Abilica",
+                            "price": 7999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Abilica B 900 er en meget kraftfuld og robust motionscykel med mange muligheder, der er lige så velegnet derhjemme som i trænin..."
+                        },
+                        {
+                            "ean": "0708447909381",
+                            "slug": "schwinn-airdyne-ad8-pro-motionscykel",
+                            "name": "Schwinn Airdyne AD8 Pro Motionscykel",
+                            "brand": "Schwinn",
+                            "price": 9999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Schwinn Airdyne AD8 er den professionelle udgave af den helt unikke træningscykel, hvor du har mulighed for både at træne arme ..."
+                        },
+                        {
+                            "ean": "8029975999128",
+                            "slug": "toorx-brx-300-ergometercykel",
+                            "name": "Toorx BRX 300 Ergometercykel",
+                            "brand": "Toorx",
+                            "price": 7999,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 32 elektroniske modstandsniveauer +16 kg. svinghjul✔ Måleprogrammer som HRC og watt for intensiv træning✔ App‑integration + trådløs pulsmåling✔ Komfortable justeringsmuligheder og let at flytte"
+                        },
+                        {
+                            "ean": "5704796046338",
+                            "slug": "asg-velofit-600-motionscykel",
+                            "name": "ASG Velofit 600 Motionscykel",
+                            "brand": "Active Sports Gear",
+                            "price": 7999,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 9 kg svinghjul og 16 elektroniske magnetiske modstandsniveauer ✔ Justerbart styr og sadel gør det nemt at tilpasse træningspositionen✔ Bluetooth App Ready - kompatibel med Kinomap"
+                        },
+                        {
+                            "ean": "4044163022062",
+                            "slug": "top-sport-ax6500-2in1-crosstrainer-motionscykel",
+                            "name": "Top Sport AX6500 2-i-1 Crosstrainer \/ Motionscykel",
+                            "brand": "TopSport",
+                            "price": 7999,
+                            "shop": "fitnessshoppen",
+                            "attributes": {
+                                "max_weight": 150,
+                                "0": ""
+                            },
+                            "description": "✔ 2-i-1 crosstrainer og motionscykel✔ 8 kg svinghjul og 10 modstandsniveauer✔ Maks. brugervægt på 150 kg"
+                        }
+                    ]
+                },
+                {
+                    "type": "product",
+                    "nr": 3,
+                    "role": "Bedst til seriøs træning",
+                    "name": "Tunturi Signature E80",
+                    "message": "Tunturi Signature E80 er ikke på lager",
+                    "alternatives": [
+                        {
+                            "ean": "0708447909381",
+                            "slug": "schwinn-airdyne-ad8-pro-motionscykel",
+                            "name": "Schwinn Airdyne AD8 Pro Motionscykel",
+                            "brand": "Schwinn",
+                            "price": 9999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Schwinn Airdyne AD8 er den professionelle udgave af den helt unikke træningscykel, hvor du har mulighed for både at træne arme ..."
+                        },
+                        {
+                            "ean": "5714237018664",
+                            "slug": "odin-pro-b920-stormride-airmag-motionscykel",
+                            "name": "Odin Pro B920 StormRide AirMag Motionscykel",
+                            "brand": "Odin",
+                            "price": 10299,
+                            "shop": "apuls",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Odin Pro B920 StormRide AirMag Motionscykel er en avanceret og kraftig motionscykel, der kombinerer dynamisk luftmodstand med elektronisk styret magnetmodstand. Med det særlige AirMag-modstandssystem, 24 elektroniske modstandsniveauer og en maksimal effek"
+                        },
+                        {
+                            "ean": "7051943748248",
+                            "slug": "abilica-b-900-motionscykel",
+                            "name": "Abilica B 900 Motionscykel",
+                            "brand": "Abilica",
+                            "price": 7999,
+                            "shop": "traeningspartner",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Abilica B 900 er en meget kraftfuld og robust motionscykel med mange muligheder, der er lige så velegnet derhjemme som i trænin..."
+                        },
+                        {
+                            "ean": "8029975999128",
+                            "slug": "toorx-brx-300-ergometercykel",
+                            "name": "Toorx BRX 300 Ergometercykel",
+                            "brand": "Toorx",
+                            "price": 7999,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 32 elektroniske modstandsniveauer +16 kg. svinghjul✔ Måleprogrammer som HRC og watt for intensiv træning✔ App‑integration + trådløs pulsmåling✔ Komfortable justeringsmuligheder og let at flytte"
+                        },
+                        {
+                            "ean": "8029975996134",
+                            "slug": "toorx-brx-3000-ergometercykel",
+                            "name": "Toorx BRX 3000 Ergometercykel",
+                            "brand": "Toorx",
+                            "price": 11999,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 16 kg svinghjul og 32 digitale modstandstrin✔ Bluetooth og app-integration plus trådløs pulsmåling✔ Komfort med justerbart sæde og store pedaler✔ Omfattende programvalg inkl. watt og HRC"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "vibrationsplade",
+            "title": "Bedste vibrationsplade: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/vibrationsplade\/",
+            "issues": [
+                {
+                    "type": "product",
+                    "nr": 4,
+                    "role": "Bedst til skånsom træning",
+                    "name": "Tunturi V10",
+                    "message": "Tunturi V10 er ikke på lager",
+                    "alternatives": [
+                        {
+                            "ean": "",
+                            "slug": "tunturi-platinum-powerbags-5-25-kg-flere-varianter",
+                            "name": "Tunturi Platinum Powerbags - 5-25 kg - Flere varianter",
+                            "brand": "Tunturi",
+                            "price": 3295,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 5 powerbags fra 5-25 kg - i alt 75 kg✔ 5 skridsikre håndtag pr. powerbag✔ Vælg med eller uden opbevaringsstativPriser fra:"
+                        },
+                        {
+                            "ean": "",
+                            "slug": "tunturi-platinum-powerbags-5-25-kg",
+                            "name": "Tunturi Platinum Powerbags - 5-25 kg",
+                            "brand": "Tunturi",
+                            "price": 3295,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 5 powerbags fra 5-25 kg - i alt 75 kg✔ 5 skridsikre håndtag pr. powerbag✔ Slidstærk konstruktion i PVC og Kevlar"
+                        },
+                        {
+                            "ean": "",
+                            "slug": "tunturi-platinum-bulgarian-bags-5-20-kg-flere-varianter",
+                            "name": "Tunturi Platinum Bulgarian Bags - 5-20 kg - Flere varianter",
+                            "brand": "Tunturi",
+                            "price": 2696,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 4 Bulgarian Bags fra 5-20 kg - i alt 50 kg✔ 5 håndtag pr. Bulgarian Bag✔ Vælg med eller uden opbevaringsstativPriser fra:"
+                        },
+                        {
+                            "ean": "",
+                            "slug": "tunturi-platinum-bulgarian-bags-5-20-kg",
+                            "name": "Tunturi Platinum Bulgarian Bags - 5-20 kg",
+                            "brand": "Tunturi",
+                            "price": 2696,
+                            "shop": "fitnessshoppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "✔ 4 Bulgarian Bags fra 5-20 kg - i alt 50 kg✔ 5 håndtag pr. Bulgarian Bag✔ Slidstærkt PVC med skridsikker overflade"
+                        },
+                        {
+                            "ean": "0847585017418",
+                            "slug": "trx-pro-4-suspension-trainer-camo",
+                            "name": "TRX - PRO 4 Suspension Trainer - Camo",
+                            "brand": "TRX",
+                            "price": 2499,
+                            "shop": "fitnessgruppen",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "TRX PRO 4 Camo - professionel slyngetræning til hele kroppen Tag din funktionelle træning til næste niveau med TRX PRO 4 Camo. Denne professionelle slyngetræner giver dig mulighed for at træne styrke, stabilitet, balance og core med din egen kropsvægt. TR"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "bedste-gravelcykel",
+            "title": "Bedste gravelcykel: Vores bud på de 5 bedste",
+            "url": "https:\/\/fitbase.dk\/koebsguide\/bedste-gravelcykel\/",
+            "issues": [
+                {
+                    "type": "product",
+                    "nr": 2,
+                    "role": "Bedst til budgettet",
+                    "name": "MBK Octane Gravel Urban Dame 7g",
+                    "message": "MBK Octane Gravel Urban Dame 7g findes ikke længere hos butikkerne (cykelexperten: aktiv, på lager, produkt publish, billede ok)",
+                    "alternatives": [
+                        {
+                            "ean": "0884603940549",
+                            "slug": "cannondale-quick-5-herre-groen",
+                            "name": "Cannondale Quick 5 Herre - Grøn",
+                            "brand": "Cannondale",
+                            "price": 4699,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Cannondale Quick er en allround cykel til både pendleren, motionisten og den udflugtshungrende cyklist. Quick fra Cannondale giver dig komfort, selvtillid og fart hvorend du vælger at køre. Cyklen har markedets letteste alustel - og er prismæssigt en af d"
+                        },
+                        {
+                            "ean": "0884603784150",
+                            "slug": "cannondale-quick-5-roed",
+                            "name": "Cannondale Quick 5 - Rød",
+                            "brand": "Cannondale",
+                            "price": 4699,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Cannondale Quick er en allround cykel til både pendleren, motionisten og den udflugtshungrende cyklist. Quick fra Cannondale giver dig komfort, selvtillid og fart hvorend du vælger at køre. Cyklen har markedets letteste alustel - og er prismæssigt en af d"
+                        },
+                        {
+                            "ean": "5712701017267",
+                            "slug": "centurion-helium-herre-7g-sort",
+                            "name": "Centurion Helium Herre 7g - Sort",
+                            "brand": "Centurion",
+                            "price": 4799,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Centurion Helium er en klassisk stålcykel med moderne aluminiumsudstyr til dig, der værdsætter funktionalitet og et smukt design. Helium er fyldt med klassiske detaljer som en retrosadel og lækkert udførte håndtag. Med sit unikke design skaber cyklen en h"
+                        },
+                        {
+                            "ean": "4251971160590",
+                            "slug": "excelsior-gaudy-herre-2027-pastel-turquoise",
+                            "name": "Excelsior Gaudy Herre 2027 - Pastel Turquoise",
+                            "brand": "Excelsior",
+                            "price": 3999,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Med et puristisk look og farvekoordinerede dele i retrostil gør Excelsior Gaudy en god figur på de daglige ture gennem byen. Det pastelturkise stel sammen med brun sadel, brune greb og karamelbrune dæk giver et klassisk retro-udtryk. Stålstellet gør cykle"
+                        },
+                        {
+                            "ean": "7615523538935",
+                            "slug": "bergamont-sweep-4-turkis",
+                            "name": "Bergamont Sweep 4 - Turkis",
+                            "brand": "Bergamont",
+                            "price": 4999,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Bergamont Sweep er som du kan se en ganske særlig cykel. Det tætteste vi kommer på den, er at sige det er en racercykel lavet til en citybike. Lynhurtig sporty cykel, med behagelig geometri og komfortable dæk. Kommer Shimano geargruppe og bremser så du ha"
+                        }
+                    ]
+                },
+                {
+                    "type": "product",
+                    "nr": 3,
+                    "role": "Bedst til damer",
+                    "name": "Principia Gravel H10 Dame 2x9g",
+                    "message": "Principia Gravel H10 Dame 2x9g findes ikke længere hos butikkerne (EAN 5707965339040 er ikke importeret fra nogen butik)",
+                    "alternatives": [
+                        {
+                            "ean": "5707965338777",
+                            "slug": "centurion-lean-herre-9g-2026-mat-pink",
+                            "name": "Centurion Lean Herre 9g 2026 - Mat Pink",
+                            "brand": "Centurion",
+                            "price": 6799,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Centurion Lean med 9 gear er den hurtigste Lean – til dig, der vil hurtigt frem i hverdagen og gerne tager den lange vej hjem i weekenden. Med 11,8 kg, et slankt aluminiumsstel og 28\" hjul er den kvik i byen og effektiv på landevejen. 9 Shiman"
+                        },
+                        {
+                            "ean": "7615523538881",
+                            "slug": "bergamont-sweep-6-groen",
+                            "name": "Bergamont Sweep 6 - Grøn",
+                            "brand": "Bergamont",
+                            "price": 6799,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Bergamont Sweep er som du kan se en ganske særlig cykel. Det tætteste vi kommer på den, er at sige det er en racercykel lavet til en citybike. Lynhurtig sporty cykel, med behagelig geometri og komfortable dæk. Kommer Shimano geargruppe og bremser så du ha"
+                        },
+                        {
+                            "ean": "5711278019049",
+                            "slug": "norden-carl-7g-herre-sort",
+                            "name": "Norden Carl 7g Herre - Sort",
+                            "brand": "Norden",
+                            "price": 6529,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Navnet Carl er nordisk og betyder “ung mand”. NORDENs Carl er dog tilegnet unge mænd i alle aldre, for i NORDENs univers er alder ikke et spørgsmål om årgang, men om tankegang. Designet er klassisk og minimalistisk, og understøtter NORDENs s"
+                        },
+                        {
+                            "ean": "0888818775637",
+                            "slug": "specialized-sirrus-x-3-0-graa-soelv",
+                            "name": "Specialized Sirrus X 3.0 - Grå\/Sølv",
+                            "brand": "Specialized",
+                            "price": 6999,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "En rigtig lækker city herrecykel fra Specialized - modellen er Sirrus X 3.0 fra 2023. Stellet er af aluminium og er i farven GLOSS FLAKE SILVER \/ ICE YELLOW \/ SATIN BLACK REFLECTIVE. Cyklen har skivebremser af mærket Tektro og 18 gear af de udvendige slag"
+                        },
+                        {
+                            "ean": "5712705003891",
+                            "slug": "avenue-broadway-herre-7g-2025-sort",
+                            "name": "Avenue Broadway Herre 7g 2025 - Sort",
+                            "brand": "Avenue",
+                            "price": 7103,
+                            "shop": "cykelexperten",
+                            "attributes": [
+                                ""
+                            ],
+                            "description": "Avenue Broadway skiller sig ud fra mængden med sin æstetik og modige design. Broadway er en anderledes cykel, som formår at udfolde sig frit og ekstravagant, uden at være prangende. Broadway er udstyret med indvendige gear, der kræver minimal vedligeholde"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
